@@ -2,10 +2,10 @@
   "format": "quizdock/quiz",
   "version": 11,
   "quiz": {
-    "title": "Discover Poland",
+    "title": "探索波蘭",
     "slug": "discover-poland",
-    "description": "Sample quiz — geography, history and culture of Poland.",
-    "language": "en",
+    "description": "範例測驗｜一起認識波蘭的地理、歷史與文化。",
+    "language": "zh-TW",
     "license": "CC-BY-4.0",
     "tags": [
       "geography",
@@ -13,7 +13,7 @@
       "culture",
       "poland"
     ],
-    "revision": 8,
+    "revision": 9,
     "feedbackEnabled": true,
     "cover": null
   },
@@ -23,7 +23,7 @@
       "layout": "welcome",
       "zones": {
         "title": "{title}",
-        "text": "Quick questions about *Polska* — from the Baltic coast to the Tatra Mountains."
+        "text": "從波羅的海沿岸到塔特拉山脈，一起探索波蘭！"
       },
       "background": {
         "image": "media/krakow-square.webp",
@@ -33,7 +33,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the capital of Poland?",
+      "prompt": "波蘭的首都是哪座城市？",
       "mediaPosition": "behind",
       "config": {
         "timeLimitS": 20,
@@ -48,31 +48,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Warsaw, on the Vistula, is also Poland’s largest city."
+            "text": "位於維斯瓦河畔的華沙也是波蘭最大的城市。"
           }
         }
       ],
       "options": [
         {
-          "text": "Kraków",
+          "text": "克拉科夫",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Gdańsk",
+          "text": "格但斯克",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Warsaw",
+          "text": "華沙",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Wrocław",
+          "text": "弗羅茨瓦夫",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -81,7 +81,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Poland has a coastline on the Baltic Sea.",
+      "prompt": "波蘭的海岸線位於波羅的海沿岸。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -91,19 +91,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Gdańsk and Gdynia are Poland’s main Baltic ports."
+            "text": "格但斯克和格丁尼亞是波蘭在波羅的海的主要港口。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -112,7 +112,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "How many provinces (voivodeships) does Poland have?",
+      "prompt": "波蘭共有幾個省？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -124,14 +124,14 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Poland has been divided into 16 voivodeships since 1999."
+            "text": "波蘭自 1999 年起劃分為 16 個省。"
           }
         }
       ]
     },
     {
       "type": "image_choice",
-      "prompt": "Which of these is the European bison, the żubr?",
+      "prompt": "哪張照片拍的是歐洲野牛？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -141,35 +141,35 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The European bison, Europe’s heaviest land animal, was returned to the wild in Białowieża Forest in the 1950s."
+            "text": "歐洲野牛是歐洲最重的陸生動物，1950 年代重返比亞沃維耶扎森林的野外環境。"
           }
         }
       ],
       "options": [
         {
           "media": "media/moose.webp",
-          "alt": "A large deer with wide flat antlers, lying in the grass",
+          "alt": "趴在草地上、鹿角寬而扁平的大型鹿",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
           "media": "media/bison.webp",
-          "alt": "Dark brown, heavy-shouldered wild cattle at the edge of a forest",
+          "alt": "森林邊緣肩部厚實的深褐色野牛",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
           "media": "media/highland-cattle.webp",
-          "alt": "Shaggy ginger cattle with long horns on a moor",
+          "alt": "荒原上有長角、毛髮蓬鬆的赤褐色牛",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
           "media": "media/yak.webp",
-          "alt": "A long-haired black and white ox on a grassy plain",
+          "alt": "草原上黑白相間的長毛牛",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -178,7 +178,7 @@
     },
     {
       "type": "multiple_choice",
-      "prompt": "Which of these famous people were born in what is now Poland?",
+      "prompt": "哪些名人的出生地位於今日的波蘭境內？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -188,31 +188,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Mozart was born in Salzburg, in today’s Austria."
+            "text": "莫札特生於今日奧地利的薩爾斯堡。"
           }
         }
       ],
       "options": [
         {
-          "text": "Frédéric Chopin",
+          "text": "蕭邦",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Marie Curie",
+          "text": "居禮夫人",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Wolfgang Amadeus Mozart",
+          "text": "莫札特",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Nicolaus Copernicus",
+          "text": "哥白尼",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -221,7 +221,7 @@
     },
     {
       "type": "text_input",
-      "prompt": "Which Polish city is home to Wawel Castle?",
+      "prompt": "瓦維爾城堡位於波蘭哪座城市？",
       "mediaPosition": "left",
       "config": {
         "timeLimitS": 20,
@@ -236,11 +236,13 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Wawel Castle, above the Vistula, was the seat of Polish kings for centuries."
+            "text": "俯瞰維斯瓦河的瓦維爾城堡曾是波蘭歷代國王長達數百年的居所。"
           }
         }
       ],
       "acceptedAnswers": [
+        "克拉科夫",
+        "克拉科夫市",
         "Kraków",
         "Krakow",
         "Cracow"
@@ -252,8 +254,8 @@
       "zones": {
         "columns": [
           {
-            "title": "Pierogi",
-            "text": "Pierogi are filled dumplings — with potato and cheese, cabbage, meat or fruit."
+            "title": "波蘭餃子",
+            "text": "波蘭餃子的內餡有馬鈴薯配起司、高麗菜、肉類或水果等多種選擇。"
           }
         ]
       },
@@ -278,7 +280,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Which river flows through both Kraków and Warsaw?",
+      "prompt": "哪條河流經克拉科夫和華沙？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -289,38 +291,38 @@
           "kind": "hint",
           "offsetS": 10,
           "data": {
-            "text": "It is Poland’s longest river.",
+            "text": "它是波蘭最長的河川。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "The Vistula, about 1,050 km long, is Poland’s longest river."
+            "text": "維斯瓦河全長約 1,050 公里，是波蘭最長的河川。"
           }
         }
       ],
       "options": [
         {
-          "text": "Oder",
+          "text": "奧得河",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Vistula",
+          "text": "維斯瓦河",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Warta",
+          "text": "瓦爾塔河",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Bug",
+          "text": "布格河",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -329,7 +331,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Order these Polish cities from north to south.",
+      "prompt": "請將這些波蘭城市由北到南排列。",
       "config": {
         "timeLimitS": 30,
         "pointsMode": "standard",
@@ -337,28 +339,28 @@
       },
       "options": [
         {
-          "text": "Wrocław",
+          "text": "弗羅茨瓦夫",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "correctOrderIndex": 2
         },
         {
-          "text": "Gdańsk",
+          "text": "格但斯克",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "correctOrderIndex": 0
         },
         {
-          "text": "Kraków",
+          "text": "克拉科夫",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "correctOrderIndex": 3
         },
         {
-          "text": "Warsaw",
+          "text": "華沙",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -368,7 +370,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Marie Curie won two Nobel Prizes. In which fields?",
+      "prompt": "居禮夫人曾獲兩座諾貝爾獎，分別是哪兩個領域？",
       "mediaPosition": "right",
       "config": {
         "timeLimitS": 20,
@@ -390,32 +392,32 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "She won the Physics prize in 1903 and the Chemistry prize in 1911."
+            "text": "她於 1903 年獲物理學獎，1911 年獲化學獎。"
           }
         }
       ],
       "options": [
         {
-          "text": "Physics and Chemistry",
+          "text": "物理學與化學",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Chemistry and Medicine",
+          "text": "化學與醫學",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Physics and Peace",
+          "text": "物理學與和平",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Medicine and Literature",
+          "text": "醫學與文學",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -425,7 +427,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Poland’s currency is the euro.",
+      "prompt": "波蘭使用的貨幣是歐元。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -435,19 +437,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Poland’s currency is the złoty."
+            "text": "波蘭的貨幣是茲羅提。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
@@ -456,7 +458,7 @@
     },
     {
       "type": "poll",
-      "prompt": "Which Polish experience would you pick?",
+      "prompt": "到波蘭旅行，你最想體驗哪一項活動？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -464,25 +466,25 @@
       },
       "options": [
         {
-          "text": "Kraków’s Old Town",
+          "text": "逛克拉科夫舊城",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Hiking in the Tatras",
+          "text": "到塔特拉山健行",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Baltic beaches",
+          "text": "漫步波羅的海沙灘",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Białowieża Forest",
+          "text": "探索比亞沃維耶扎森林",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -493,13 +495,13 @@
       "type": "slide",
       "layout": "titleTwoColumns",
       "zones": {
-        "title": "Polish Nobel laureates",
+        "title": "波蘭的諾貝爾獎得主",
         "columns": [
           {
-            "text": "**Marie Skłodowska-Curie** — Physics in 1903, Chemistry in 1911."
+            "text": "**居禮夫人**於 1903 年獲物理學獎，1911 年獲化學獎。"
           },
           {
-            "text": "**Henryk Sienkiewicz** — Literature in 1905, for his epic novels."
+            "text": "**顯克維奇**憑史詩小說於 1905 年獲文學獎。"
           }
         ]
       },
@@ -519,47 +521,47 @@
   "media": {
     "media/krakow-square.webp": {
       "name": "krakow-square.webp",
-      "alt": "Kraków’s Main Market Square lit up at dusk",
+      "alt": "暮色中亮起燈光的克拉科夫中央市集廣場",
       "credit": "Jorge Láscar from Australia · CC BY 2.0 · Wikimedia Commons"
     },
     "media/warsaw.webp": {
       "name": "warsaw.webp",
-      "alt": "Colourful merchant houses around the Old Town Market Square in Warsaw",
+      "alt": "華沙舊城市集廣場周圍色彩繽紛的商人住宅",
       "credit": "Igor123121 · CC BY 4.0 · Wikimedia Commons"
     },
     "media/moose.webp": {
       "name": "moose.webp",
-      "alt": "A large deer with wide flat antlers, lying in the grass",
+      "alt": "趴在草地上、鹿角寬而扁平的大型鹿",
       "credit": "Ryan Hagerty · Public domain · Wikimedia Commons"
     },
     "media/bison.webp": {
       "name": "bison.webp",
-      "alt": "Dark brown, heavy-shouldered wild cattle at the edge of a forest",
+      "alt": "森林邊緣肩部厚實的深褐色野牛",
       "credit": "Frank Vassen · CC BY 2.0 · Wikimedia Commons"
     },
     "media/highland-cattle.webp": {
       "name": "highland-cattle.webp",
-      "alt": "Shaggy ginger cattle with long horns on a moor",
+      "alt": "荒原上有長角、毛髮蓬鬆的赤褐色牛",
       "credit": "Miquel Rosselló Calafell · CC0 · Wikimedia Commons"
     },
     "media/yak.webp": {
       "name": "yak.webp",
-      "alt": "A long-haired black and white ox on a grassy plain",
+      "alt": "草原上黑白相間的長毛牛",
       "credit": "Bernard Gagnon · CC0 · Wikimedia Commons"
     },
     "media/wawel.webp": {
       "name": "wawel.webp",
-      "alt": "Wawel Castle and Cathedral, with red roofs and green domes",
+      "alt": "瓦維爾城堡和主教座堂的紅屋頂與綠色圓頂",
       "credit": "FotoCavallo · CC BY 3.0 · Wikimedia Commons"
     },
     "media/pierogi.webp": {
       "name": "pierogi.webp",
-      "alt": "A plate of pierogi dumplings sprinkled with herbs",
+      "alt": "一盤撒著香草的波蘭餃子",
       "credit": "Alper Çuğun from Berlin, Germany · CC BY 2.0 · Wikimedia Commons"
     },
     "media/marie-curie.webp": {
       "name": "marie-curie.webp",
-      "alt": "Marie Curie seated beside a laboratory bench, around 1900",
+      "alt": "約 1900 年，居禮夫人坐在實驗桌旁",
       "credit": "Unknown author · Public domain · Wikimedia Commons"
     }
   }

@@ -2,10 +2,10 @@
   "format": "quizdock/quiz",
   "version": 11,
   "quiz": {
-    "title": "Discover Taiwan",
+    "title": "探索臺灣",
     "slug": "discover-taiwan",
-    "description": "Sample quiz — geography, history and culture of Taiwan.",
-    "language": "en",
+    "description": "範例測驗｜一起認識臺灣的地理、歷史與文化。",
+    "language": "zh-TW",
     "license": "CC-BY-4.0",
     "tags": [
       "geography",
@@ -13,7 +13,7 @@
       "culture",
       "taiwan"
     ],
-    "revision": 10,
+    "revision": 11,
     "feedbackEnabled": true,
     "cover": null
   },
@@ -23,7 +23,7 @@
       "layout": "welcome",
       "zones": {
         "title": "{title}",
-        "text": "Quick questions about *Formosa* — from Taipei 101 to Taroko Gorge."
+        "text": "從台北 101 到太魯閣峽谷，一起探索美麗的臺灣！"
       },
       "background": {
         "image": "media/taipei-twilight.webp",
@@ -33,7 +33,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the capital of Taiwan?",
+      "prompt": "臺灣的首都是哪座城市？",
       "mediaPosition": "behind",
       "config": {
         "timeLimitS": 20,
@@ -48,31 +48,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Taipei, in the north of the island, is the seat of government."
+            "text": "臺北市位於臺灣北部，是中央政府所在地。"
           }
         }
       ],
       "options": [
         {
-          "text": "Kaohsiung",
+          "text": "高雄市",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Taichung",
+          "text": "臺中市",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Taipei",
+          "text": "臺北市",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Tainan",
+          "text": "臺南市",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -81,7 +81,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Taiwan is crossed by the Tropic of Cancer.",
+      "prompt": "北回歸線穿過臺灣。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -91,19 +91,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Tropic of Cancer runs through Chiayi and Hualien counties."
+            "text": "北回歸線行經嘉義縣和花蓮縣等地。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -112,7 +112,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "How many floors does Taipei 101 have?",
+      "prompt": "台北 101 的地上樓層共有幾層？",
       "mediaPosition": "left",
       "config": {
         "timeLimitS": 15,
@@ -130,21 +130,21 @@
           "kind": "hint",
           "offsetS": 7,
           "data": {
-            "text": "The answer is in its name.",
+            "text": "答案就藏在大樓的名字裡。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "The name says it all — 101 floors above ground."
+            "text": "正如其名，台北 101 的地上樓層共有 101 層。"
           }
         }
       ]
     },
     {
       "type": "image_choice",
-      "prompt": "Which of these skyscrapers is Taipei 101?",
+      "prompt": "哪棟摩天大樓是台北 101？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -154,35 +154,35 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Taipei 101 was the world’s tallest building from 2004 to 2010."
+            "text": "台北 101 在 2004 至 2010 年間曾是世界第一高樓。"
           }
         }
       ],
       "options": [
         {
           "media": "media/petronas.webp",
-          "alt": "Two identical steel towers linked by a sky bridge, lit at night",
+          "alt": "夜間點燈的雙塔，中間以空橋相連",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
           "media": "media/shanghai-tower.webp",
-          "alt": "A glass tower twisting as it rises",
+          "alt": "向上扭轉的玻璃高樓",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
           "media": "media/taipei-101-choice.webp",
-          "alt": "A tower of stacked segments like a bamboo stalk, above a city at dusk",
+          "alt": "暮色中矗立在市區、外形如竹節般層層堆疊的高樓",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
           "media": "media/burj-khalifa.webp",
-          "alt": "A very slender tower rising above a desert city",
+          "alt": "沙漠城市中極為細長的高塔",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -191,7 +191,7 @@
     },
     {
       "type": "multiple_choice",
-      "prompt": "Which of these are popular Taiwanese night-market foods?",
+      "prompt": "哪些是臺灣夜市常見的特色小吃或飲料？",
       "mediaPosition": "right",
       "config": {
         "timeLimitS": 20,
@@ -206,31 +206,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Bubble tea was invented in Taiwan in the 1980s."
+            "text": "珍珠奶茶在 1980 年代誕生於臺灣。"
           }
         }
       ],
       "options": [
         {
-          "text": "Stinky tofu",
+          "text": "臭豆腐",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Bubble tea",
+          "text": "珍珠奶茶",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Oyster omelette",
+          "text": "蚵仔煎",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Croissant",
+          "text": "可頌",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -239,7 +239,7 @@
     },
     {
       "type": "text_input",
-      "prompt": "Which marble-walled gorge is Taiwan’s most famous national park?",
+      "prompt": "臺灣哪座國家公園以壯麗的大理岩峽谷聞名？",
       "mediaPosition": "top",
       "config": {
         "timeLimitS": 20,
@@ -254,11 +254,14 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Taroko National Park lies on the east coast, near Hualien."
+            "text": "太魯閣國家公園橫跨花蓮、南投和臺中，以立霧溪切割出的峽谷聞名。"
           }
         }
       ],
       "acceptedAnswers": [
+        "太魯閣",
+        "太魯閣峽谷",
+        "太魯閣國家公園",
         "Taroko",
         "Taroko Gorge"
       ]
@@ -269,8 +272,8 @@
       "zones": {
         "columns": [
           {
-            "title": "Born in Taiwan",
-            "text": "Bubble tea — *zhēnzhū nǎichá* — was first served in Taichung in the 1980s."
+            "title": "臺灣原創的好滋味",
+            "text": "1980 年代，臺中的茶館開始販售珍珠奶茶。"
           }
         ]
       },
@@ -295,7 +298,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the highest mountain in Taiwan?",
+      "prompt": "臺灣最高的山是哪一座？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -306,38 +309,38 @@
           "kind": "hint",
           "offsetS": 10,
           "data": {
-            "text": "It stands just under 4,000 m.",
+            "text": "海拔略低於 4,000 公尺。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "Yushan reaches 3,952 m — the highest peak in East Asia outside the Himalayas."
+            "text": "玉山主峰海拔 3,952 公尺，是臺灣第一高峰。"
           }
         }
       ],
       "options": [
         {
-          "text": "Yushan (Jade Mountain)",
+          "text": "玉山",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Alishan",
+          "text": "阿里山",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Xueshan",
+          "text": "雪山",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Hehuanshan",
+          "text": "合歡山",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -346,7 +349,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Order these Taiwanese cities from north to south.",
+      "prompt": "請將這些臺灣城市由北到南排列。",
       "config": {
         "timeLimitS": 30,
         "pointsMode": "standard",
@@ -354,28 +357,28 @@
       },
       "options": [
         {
-          "text": "Kaohsiung",
+          "text": "高雄市",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "correctOrderIndex": 3
         },
         {
-          "text": "Taipei",
+          "text": "臺北市",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "correctOrderIndex": 0
         },
         {
-          "text": "Tainan",
+          "text": "臺南市",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "correctOrderIndex": 2
         },
         {
-          "text": "Taichung",
+          "text": "臺中市",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -385,7 +388,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Which language is the most widely spoken in Taiwan?",
+      "prompt": "臺灣最普遍使用的口語是哪一種？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "double",
@@ -402,33 +405,33 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Mandarin is the official language; Taiwanese Hokkien is the second most spoken."
+            "text": "臺灣最普遍使用的口語是華語，其次是臺語。"
           }
         }
       ],
       "options": [
         {
-          "text": "Japanese",
+          "text": "日語",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Mandarin Chinese",
+          "text": "華語（國語）",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Cantonese",
+          "text": "粵語",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Hokkien",
+          "text": "臺語（閩南語）",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -437,7 +440,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Taiwan was a Japanese colony for fifty years, from 1895 to 1945.",
+      "prompt": "臺灣從 1895 年到 1945 年經歷了 50 年的日本統治。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -447,19 +450,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Japanese rule began with the Treaty of Shimonoseki (1895)."
+            "text": "1895 年簽訂《馬關條約》後，臺灣進入日治時期。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -468,7 +471,7 @@
     },
     {
       "type": "poll",
-      "prompt": "Which Taiwanese experience would you pick?",
+      "prompt": "在臺灣，你最想體驗哪一項活動？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -476,25 +479,25 @@
       },
       "options": [
         {
-          "text": "Night market",
+          "text": "逛夜市",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Hot springs",
+          "text": "泡溫泉",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Hiking Yushan",
+          "text": "爬玉山",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Sun Moon Lake",
+          "text": "遊日月潭",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -507,16 +510,16 @@
       "zones": {
         "columns": [
           {
-            "title": "3,952 m",
-            "text": "Yushan, Taiwan’s highest peak."
+            "title": "3,952 公尺",
+            "text": "臺灣最高峰玉山主峰的海拔。"
           },
           {
-            "title": "508 m",
-            "text": "Taipei 101, the world’s tallest building from 2004 to 2010."
+            "title": "508 公尺",
+            "text": "台北 101 的高度，曾於 2004 至 2010 年間位居世界第一。"
           },
           {
-            "title": "23 million",
-            "text": "People living in Taiwan."
+            "title": "約 2,300 萬人",
+            "text": "臺灣的人口數。"
           }
         ]
       },
@@ -536,52 +539,52 @@
   "media": {
     "media/taipei-twilight.webp": {
       "name": "taipei-twilight.webp",
-      "alt": "Taipei 101 above the city at twilight",
+      "alt": "暮色中的台北 101 與城市天際線",
       "credit": "Ken Marshall · CC BY 4.0 · Wikimedia Commons"
     },
     "media/taipei.webp": {
       "name": "taipei.webp",
-      "alt": "Taipei’s towers and avenues seen from above",
+      "alt": "俯瞰臺北市的高樓與大道",
       "credit": "othree · CC BY 2.0 · Wikimedia Commons"
     },
     "media/taipei-101.webp": {
       "name": "taipei-101.webp",
-      "alt": "Taipei 101 seen from its foot, rising into the sky",
+      "alt": "從台北 101 樓下仰望高聳的建築",
       "credit": "Balon Greyjoy · CC0 · Wikimedia Commons"
     },
     "media/night-market.webp": {
       "name": "night-market.webp",
-      "alt": "A crowded night market street under rows of yellow lanterns",
+      "alt": "一排排黃色燈籠下人潮擁擠的夜市街道",
       "credit": "Bigmorr · CC0 · Wikimedia Commons"
     },
     "media/taroko.webp": {
       "name": "taroko.webp",
-      "alt": "The marble cliffs of Taroko Gorge above a river",
+      "alt": "太魯閣峽谷河道兩側的大理岩峭壁",
       "credit": "Balon Greyjoy · CC0 · Wikimedia Commons"
     },
     "media/petronas.webp": {
       "name": "petronas.webp",
-      "alt": "Two identical steel towers linked by a sky bridge, lit at night",
+      "alt": "夜間點燈的雙塔，中間以空橋相連",
       "credit": "Vlad Shapochnikov vladshap · CC0 · Wikimedia Commons"
     },
     "media/shanghai-tower.webp": {
       "name": "shanghai-tower.webp",
-      "alt": "A glass tower twisting as it rises",
+      "alt": "向上扭轉的玻璃高樓",
       "credit": "Ermell · CC0 · Wikimedia Commons"
     },
     "media/taipei-101-choice.webp": {
       "name": "taipei-101-choice.webp",
-      "alt": "A tower of stacked segments like a bamboo stalk, above a city",
+      "alt": "城市中外形如竹節般層層堆疊的高樓",
       "credit": "Sinchen.Lin · CC BY 2.0 · Wikimedia Commons"
     },
     "media/burj-khalifa.webp": {
       "name": "burj-khalifa.webp",
-      "alt": "A very slender tower rising above a desert city",
+      "alt": "沙漠城市中極為細長的高塔",
       "credit": "Tim Reckmann from Hamm, Deutschland · CC BY 2.0 · Wikimedia Commons"
     },
     "media/bubble-tea.webp": {
       "name": "bubble-tea.webp",
-      "alt": "A tall glass of milk tea with tapioca pearls",
+      "alt": "一大杯加了粉圓的奶茶",
       "credit": "Battlesnake1 · CC0 · Wikimedia Commons"
     }
   }

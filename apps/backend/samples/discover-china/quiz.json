@@ -2,10 +2,10 @@
   "format": "quizdock/quiz",
   "version": 11,
   "quiz": {
-    "title": "Discover China",
+    "title": "探索中國",
     "slug": "discover-china",
-    "description": "Sample quiz — geography, history and culture of China.",
-    "language": "en",
+    "description": "範例測驗｜一起認識中國的地理、歷史與文化。",
+    "language": "zh-TW",
     "license": "CC-BY-4.0",
     "tags": [
       "geography",
@@ -13,7 +13,7 @@
       "culture",
       "china"
     ],
-    "revision": 8,
+    "revision": 9,
     "feedbackEnabled": true,
     "cover": null
   },
@@ -23,7 +23,7 @@
       "layout": "welcome",
       "zones": {
         "title": "{title}",
-        "text": "Quick questions about *Zhōngguó* — from the Great Wall to the Yangtze."
+        "text": "從萬里長城到長江，一起探索中國！"
       },
       "background": {
         "image": "media/great-wall.webp",
@@ -33,7 +33,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the capital of China?",
+      "prompt": "中國的首都是哪座城市？",
       "mediaPosition": "behind",
       "config": {
         "timeLimitS": 20,
@@ -48,31 +48,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Beijing, in the north, is home to the Forbidden City and the Temple of Heaven."
+            "text": "北京位於中國北方，故宮和天壇都在這裡。"
           }
         }
       ],
       "options": [
         {
-          "text": "Shanghai",
+          "text": "上海",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Beijing",
+          "text": "北京",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Xi’an",
+          "text": "西安",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Nanjing",
+          "text": "南京",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -81,7 +81,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "The Yangtze is the longest river in Asia.",
+      "prompt": "長江是亞洲最長的河川。",
       "mediaPosition": "right",
       "config": {
         "timeLimitS": 10,
@@ -96,19 +96,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "It flows about 6,300 km and reaches the sea at Shanghai."
+            "text": "長江全長約 6,300 公里，在上海附近入海。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -117,7 +117,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "How many animals make up the Chinese zodiac?",
+      "prompt": "傳統生肖共有幾種動物？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -129,14 +129,14 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The cycle runs from the Rat to the Pig, one animal for each year."
+            "text": "從鼠到豬，每年由一種動物代表，依序循環。"
           }
         }
       ]
     },
     {
       "type": "image_choice",
-      "prompt": "Which of these is the Terracotta Army?",
+      "prompt": "哪張照片拍的是兵馬俑？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -146,35 +146,35 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The clay soldiers were buried near Xi’an more than 2,200 years ago."
+            "text": "這些陶俑在 2,200 多年前埋藏於西安附近。"
           }
         }
       ],
       "options": [
         {
           "media": "media/moai.webp",
-          "alt": "A huge stone head with a long face, on a grassy hillside",
+          "alt": "青草山坡上的巨大長臉石像",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
           "media": "media/stonehenge.webp",
-          "alt": "A ring of standing stones on a green plain",
+          "alt": "綠色平原上圍成一圈的巨石",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
           "media": "media/terracotta-army.webp",
-          "alt": "Rows of life-size clay soldiers standing in long trenches",
+          "alt": "長坑中整齊排列的等身陶俑",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
           "media": "media/sphinx.webp",
-          "alt": "A stone lion with a human head, with a pyramid behind it",
+          "alt": "後方有金字塔的人面獅身石像",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -183,7 +183,7 @@
     },
     {
       "type": "multiple_choice",
-      "prompt": "Which of these were invented in ancient China?",
+      "prompt": "哪些是中國古代的發明？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -193,31 +193,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The telescope was first made in the Netherlands, around 1608."
+            "text": "望遠鏡最早於 1608 年左右在荷蘭製成。"
           }
         }
       ],
       "options": [
         {
-          "text": "Paper",
+          "text": "紙",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Telescope",
+          "text": "望遠鏡",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Gunpowder",
+          "text": "火藥",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Compass",
+          "text": "指南針",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -226,7 +226,7 @@
     },
     {
       "type": "text_input",
-      "prompt": "Name this bamboo-eating bear, found in the wild only in China.",
+      "prompt": "這種愛吃竹子、野外族群只分布在中國的熊叫什麼？",
       "mediaPosition": "left",
       "config": {
         "timeLimitS": 20,
@@ -241,11 +241,15 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Wild giant pandas live in the mountain forests of central China."
+            "text": "野生大貓熊棲息在中國中部的山林裡。"
           }
         }
       ],
       "acceptedAnswers": [
+        "大貓熊",
+        "貓熊",
+        "大熊貓",
+        "熊貓",
         "Giant panda",
         "Panda"
       ]
@@ -256,8 +260,8 @@
       "zones": {
         "columns": [
           {
-            "title": "The Forbidden City",
-            "text": "Beijing’s *Forbidden City* was the palace of China’s emperors for nearly 500 years."
+            "title": "紫禁城",
+            "text": "北京的紫禁城曾是明清兩代皇帝的宮殿，前後近 500 年。"
           }
         ]
       },
@@ -282,7 +286,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Whose teachings are collected in the Analects?",
+      "prompt": "《論語》主要記錄了誰的言行？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -299,32 +303,32 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Analects gather the sayings of Confucius, who lived around 551–479 BC."
+            "text": "《論語》收錄了孔子的言論。孔子約生於西元前 551 年，卒於西元前 479 年。"
           }
         }
       ],
       "options": [
         {
-          "text": "Laozi",
+          "text": "老子",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Mencius",
+          "text": "孟子",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Confucius",
+          "text": "孔子",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Sun Tzu",
+          "text": "孫子",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -334,7 +338,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Order these Chinese dynasties, oldest first.",
+      "prompt": "請將這些朝代由早到晚排列。",
       "config": {
         "timeLimitS": 30,
         "pointsMode": "standard",
@@ -342,28 +346,28 @@
       },
       "options": [
         {
-          "text": "Ming",
+          "text": "明朝",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "correctOrderIndex": 3
         },
         {
-          "text": "Qin",
+          "text": "秦朝",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "correctOrderIndex": 0
         },
         {
-          "text": "Tang",
+          "text": "唐朝",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "correctOrderIndex": 2
         },
         {
-          "text": "Han",
+          "text": "漢朝",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -373,7 +377,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Who was the first emperor of a unified China?",
+      "prompt": "第一位統一中國的皇帝是誰？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "double",
@@ -384,38 +388,38 @@
           "kind": "hint",
           "offsetS": 10,
           "data": {
-            "text": "His terracotta army guards his tomb near Xi’an.",
+            "text": "他的陵墓位於西安附近，有兵馬俑守衛。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "Qin Shi Huang unified China in 221 BC and founded the Qin dynasty."
+            "text": "秦始皇於西元前 221 年統一六國，建立秦朝。"
           }
         }
       ],
       "options": [
         {
-          "text": "Qin Shi Huang",
+          "text": "秦始皇",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Kublai Khan",
+          "text": "忽必烈",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Emperor Wu of Han",
+          "text": "漢武帝",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Emperor Taizong",
+          "text": "唐太宗",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -424,7 +428,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "The Great Wall of China can be seen with the naked eye from the Moon.",
+      "prompt": "從月球上用肉眼就能看見萬里長城。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -434,19 +438,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The wall is far too narrow — it is hard to spot even from low orbit."
+            "text": "長城太窄，即使從近地軌道也很難辨認。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
@@ -455,7 +459,7 @@
     },
     {
       "type": "poll",
-      "prompt": "Which Chinese experience would you pick?",
+      "prompt": "到中國旅行，你最想體驗哪一項活動？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -463,25 +467,25 @@
       },
       "options": [
         {
-          "text": "Walking the Great Wall",
+          "text": "登長城",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Cruising the Yangtze",
+          "text": "搭船遊長江",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Pandas in Chengdu",
+          "text": "到成都看貓熊",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Dim sum in a tea house",
+          "text": "到茶樓吃點心",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -492,8 +496,8 @@
       "type": "slide",
       "layout": "quote",
       "zones": {
-        "text": "A journey of a thousand miles begins with a single step.",
-        "source": "Laozi, *Tao Te Ching*"
+        "text": "千里之行，始於足下。",
+        "source": "老子《道德經》"
       },
       "background": {
         "gradient": {
@@ -511,47 +515,47 @@
   "media": {
     "media/great-wall.webp": {
       "name": "great-wall.webp",
-      "alt": "The Great Wall winding over green hills at Jinshanling",
+      "alt": "金山嶺長城蜿蜒穿過翠綠山巒",
       "credit": "Mx. Granger · CC0 · Wikimedia Commons"
     },
     "media/temple-of-heaven.webp": {
       "name": "temple-of-heaven.webp",
-      "alt": "The round, triple-roofed Hall of Prayer at Beijing’s Temple of Heaven",
+      "alt": "北京天壇祈年殿的三層圓形屋頂",
       "credit": "Balon Greyjoy · CC0 · Wikimedia Commons"
     },
     "media/yangtze.webp": {
       "name": "yangtze.webp",
-      "alt": "The Yangtze River between steep green cliffs",
+      "alt": "長江流經陡峭的青翠山壁",
       "credit": "Dong Zhang perfumekiller · CC0 · Wikimedia Commons"
     },
     "media/moai.webp": {
       "name": "moai.webp",
-      "alt": "A huge stone head with a long face, on a grassy hillside",
+      "alt": "青草山坡上的巨大長臉石像",
       "credit": "Yvan Neault · CC BY 3.0 · Wikimedia Commons"
     },
     "media/stonehenge.webp": {
       "name": "stonehenge.webp",
-      "alt": "A ring of standing stones on a green plain",
+      "alt": "綠色平原上圍成一圈的巨石",
       "credit": "Hotolmo22 · CC0 · Wikimedia Commons"
     },
     "media/terracotta-army.webp": {
       "name": "terracotta-army.webp",
-      "alt": "Rows of life-size clay soldiers standing in long trenches",
+      "alt": "長坑中整齊排列的等身陶俑",
       "credit": "xiquinhosilva · CC BY 2.0 · Wikimedia Commons"
     },
     "media/sphinx.webp": {
       "name": "sphinx.webp",
-      "alt": "A stone lion with a human head, with a pyramid behind it",
+      "alt": "後方有金字塔的人面獅身石像",
       "credit": "Hesham Ebaid · CC0 · Wikimedia Commons"
     },
     "media/panda.webp": {
       "name": "panda.webp",
-      "alt": "A black-and-white bear among bamboo leaves",
+      "alt": "竹葉間的黑白色熊",
       "credit": "randychiu · CC BY 2.0 · Wikimedia Commons"
     },
     "media/forbidden-city.webp": {
       "name": "forbidden-city.webp",
-      "alt": "Red halls with golden roofs and white marble terraces in the Forbidden City",
+      "alt": "紫禁城的紅牆、金瓦與漢白玉臺階",
       "credit": "Ray Devlin · CC BY 2.0 · Wikimedia Commons"
     }
   }

@@ -30,24 +30,24 @@ const AIDS = ['hint', 'fifty'];
 describe('the shipped samples', () => {
   const samples = loadSamples();
 
-  it('all in English', () => {
+  it('all in Traditional Chinese (Taiwan)', () => {
     expect(samples.map((s) => [s.key, s.manifest.quiz.language])).toEqual([
-      ['discover-brazil', 'en'],
-      ['discover-china', 'en'],
-      ['discover-czechia', 'en'],
-      ['discover-estonia', 'en'],
-      ['discover-france', 'en'],
-      ['discover-germany', 'en'],
-      ['discover-india', 'en'],
-      ['discover-italy', 'en'],
-      ['discover-japan', 'en'],
-      ['discover-poland', 'en'],
-      ['discover-portugal', 'en'],
-      ['discover-russia', 'en'],
-      ['discover-spain', 'en'],
-      ['discover-taiwan', 'en'],
-      ['discover-turkiye', 'en'],
-      ['discover-united-kingdom', 'en'],
+      ['discover-brazil', 'zh-TW'],
+      ['discover-china', 'zh-TW'],
+      ['discover-czechia', 'zh-TW'],
+      ['discover-estonia', 'zh-TW'],
+      ['discover-france', 'zh-TW'],
+      ['discover-germany', 'zh-TW'],
+      ['discover-india', 'zh-TW'],
+      ['discover-italy', 'zh-TW'],
+      ['discover-japan', 'zh-TW'],
+      ['discover-poland', 'zh-TW'],
+      ['discover-portugal', 'zh-TW'],
+      ['discover-russia', 'zh-TW'],
+      ['discover-spain', 'zh-TW'],
+      ['discover-taiwan', 'zh-TW'],
+      ['discover-turkiye', 'zh-TW'],
+      ['discover-united-kingdom', 'zh-TW'],
     ]);
   });
 

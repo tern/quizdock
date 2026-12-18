@@ -1,5 +1,7 @@
 # Sample quizzes
 
+本分支將 QuizDock 的 16 套內建範例改編為臺灣繁體中文（zh-TW）。填答題接受繁中及原文答案，媒體授權和署名沿用原始資料。
+
 One folder per sample, in the bundle format ([docs/quiz-bundle.md](../../../docs/quiz-bundle.md)):
 `quiz.json` next to its `media/`. The folder's name identifies the sample from one release to
 the next: the catalogue replaces a sample in place when its `quiz.revision` goes up.

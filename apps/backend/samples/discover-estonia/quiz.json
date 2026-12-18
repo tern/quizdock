@@ -2,10 +2,10 @@
   "format": "quizdock/quiz",
   "version": 11,
   "quiz": {
-    "title": "Discover Estonia",
+    "title": "探索愛沙尼亞",
     "slug": "discover-estonia",
-    "description": "Sample quiz — geography, history and culture of Estonia.",
-    "language": "en",
+    "description": "範例測驗｜一起認識愛沙尼亞的地理、歷史與文化。",
+    "language": "zh-TW",
     "license": "CC-BY-4.0",
     "tags": [
       "geography",
@@ -13,7 +13,7 @@
       "culture",
       "estonia"
     ],
-    "revision": 1,
+    "revision": 2,
     "feedbackEnabled": true,
     "cover": null
   },
@@ -23,7 +23,7 @@
       "layout": "welcome",
       "zones": {
         "title": "{title}",
-        "text": "Quick questions about *Eesti* — from Tallinn’s towers to the islands of the Baltic."
+        "text": "從塔林的高塔到波羅的海群島，一起探索愛沙尼亞！"
       },
       "background": {
         "image": "media/tallinn.webp",
@@ -33,7 +33,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the capital of Estonia?",
+      "prompt": "愛沙尼亞的首都是哪座城市？",
       "mediaPosition": "top",
       "config": {
         "timeLimitS": 20,
@@ -48,31 +48,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Riga and Vilnius are the capitals of Latvia and Lithuania."
+            "text": "里加和維爾紐斯分別是拉脫維亞和立陶宛的首都。"
           }
         }
       ],
       "options": [
         {
-          "text": "Tartu",
+          "text": "塔爾圖",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Riga",
+          "text": "里加",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Tallinn",
+          "text": "塔林",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Vilnius",
+          "text": "維爾紐斯",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -81,7 +81,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Estonia uses the euro.",
+      "prompt": "愛沙尼亞使用歐元。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -91,19 +91,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Estonia adopted the euro in 2011."
+            "text": "愛沙尼亞於 2011 年開始使用歐元。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -112,7 +112,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "In which year did Estonia join the European Union?",
+      "prompt": "愛沙尼亞在哪一年加入歐盟？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -124,14 +124,14 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Estonia joined the EU, and NATO, in 2004."
+            "text": "愛沙尼亞於 2004 年加入歐盟和北約。"
           }
         }
       ]
     },
     {
       "type": "image_choice",
-      "prompt": "Which of these is the barn swallow, Estonia’s national bird?",
+      "prompt": "哪一隻是愛沙尼亞的國鳥家燕？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -141,35 +141,35 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The barn swallow comes back to Estonia every spring."
+            "text": "每年春天，家燕都會飛回愛沙尼亞。"
           }
         }
       ],
       "options": [
         {
           "media": "media/robin.webp",
-          "alt": "A small brown bird with an orange-red breast",
+          "alt": "胸前橘紅色的褐色小鳥",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
           "media": "media/magpie.webp",
-          "alt": "A black and white bird with a long tail",
+          "alt": "尾巴細長的黑白色鳥",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
           "media": "media/kingfisher.webp",
-          "alt": "A small bright blue and orange bird with a long beak",
+          "alt": "長喙、羽色鮮藍與橘色的小鳥",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
           "media": "media/swallow.webp",
-          "alt": "A slender blue-black bird with a red throat and forked tail",
+          "alt": "喉部紅色、尾巴分岔的修長藍黑色鳥",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -178,7 +178,7 @@
     },
     {
       "type": "multiple_choice",
-      "prompt": "Which of these countries share a land border with Estonia?",
+      "prompt": "哪些國家與愛沙尼亞有陸地邊界？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -188,31 +188,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Finland lies across the Gulf of Finland; Lithuania borders Latvia, not Estonia."
+            "text": "芬蘭與愛沙尼亞隔著芬蘭灣，立陶宛則與拉脫維亞相鄰，和愛沙尼亞沒有接壤。"
           }
         }
       ],
       "options": [
         {
-          "text": "Latvia",
+          "text": "拉脫維亞",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Finland",
+          "text": "芬蘭",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Russia",
+          "text": "俄羅斯",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Lithuania",
+          "text": "立陶宛",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -221,7 +221,7 @@
     },
     {
       "type": "text_input",
-      "prompt": "Which Estonian city is home to the country’s oldest university?",
+      "prompt": "愛沙尼亞最古老的大學位於哪座城市？",
       "mediaPosition": "left",
       "config": {
         "timeLimitS": 20,
@@ -236,11 +236,13 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The University of Tartu was founded in 1632."
+            "text": "塔爾圖大學創立於 1632 年。"
           }
         }
       ],
       "acceptedAnswers": [
+        "塔爾圖",
+        "塔爾圖市",
         "Tartu",
         "Dorpat"
       ]
@@ -252,8 +254,8 @@
         "columns": [
           {},
           {
-            "title": "The Song Festival",
-            "text": "First held in Tartu in 1869, it now gathers tens of thousands of singers in Tallinn every five years."
+            "title": "合唱節",
+            "text": "1869 年首度在塔爾圖舉辦，如今每五年就有數萬名歌手齊聚塔林演唱。"
           }
         ]
       },
@@ -278,7 +280,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is Estonia’s largest island?",
+      "prompt": "愛沙尼亞最大的島嶼是哪一座？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -289,38 +291,38 @@
           "kind": "hint",
           "offsetS": 10,
           "data": {
-            "text": "Its name means “island land”.",
+            "text": "島名有「島嶼之地」的意思。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "Saaremaa is Estonia’s largest island; Gotland belongs to Sweden."
+            "text": "薩雷馬島是愛沙尼亞最大的島嶼，哥特蘭島則屬於瑞典。"
           }
         }
       ],
       "options": [
         {
-          "text": "Saaremaa",
+          "text": "薩雷馬島",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Hiiumaa",
+          "text": "希烏馬島",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Muhu",
+          "text": "穆胡島",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Gotland",
+          "text": "哥特蘭島",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -329,7 +331,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Order these capitals from north to south.",
+      "prompt": "請將這些首都由北到南排列。",
       "config": {
         "timeLimitS": 30,
         "pointsMode": "standard",
@@ -337,28 +339,28 @@
       },
       "options": [
         {
-          "text": "Riga",
+          "text": "里加",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "correctOrderIndex": 2
         },
         {
-          "text": "Helsinki",
+          "text": "赫爾辛基",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "correctOrderIndex": 0
         },
         {
-          "text": "Vilnius",
+          "text": "維爾紐斯",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "correctOrderIndex": 3
         },
         {
-          "text": "Tallinn",
+          "text": "塔林",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -368,7 +370,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the name of Estonia’s national epic?",
+      "prompt": "愛沙尼亞的民族史詩叫什麼名字？",
       "mediaPosition": "right",
       "config": {
         "timeLimitS": 20,
@@ -390,32 +392,32 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "*Kalevipoeg*, by Friedrich Reinhold Kreutzwald, was first published between 1857 and 1861."
+            "text": "克羅伊茨瓦爾德的《卡列維之子》於 1857 至 1861 年間首次出版。"
           }
         }
       ],
       "options": [
         {
-          "text": "Kalevala",
+          "text": "卡勒瓦拉",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Lāčplēsis",
+          "text": "屠熊者",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Kalevipoeg",
+          "text": "卡列維之子",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Beowulf",
+          "text": "貝武夫",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -425,7 +427,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Estonia was the first country to let voters elect its parliament online.",
+      "prompt": "愛沙尼亞是全球第一個開放選民在線上投票選出國會議員的國家。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -435,19 +437,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Estonians first voted online in a parliamentary election in 2007."
+            "text": "2007 年，愛沙尼亞選民首度在國會選舉中透過網路投票。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -456,7 +458,7 @@
     },
     {
       "type": "poll",
-      "prompt": "Which Estonian experience would you pick?",
+      "prompt": "到愛沙尼亞旅行，你最想體驗哪一項活動？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -464,25 +466,25 @@
       },
       "options": [
         {
-          "text": "Tallinn’s Old Town",
+          "text": "逛塔林舊城",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "The bogs of Lahemaa",
+          "text": "探索拉赫馬沼澤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "The island of Saaremaa",
+          "text": "遊薩雷馬島",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "A smoke sauna",
+          "text": "體驗煙燻三溫暖",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -495,16 +497,16 @@
       "zones": {
         "columns": [
           {
-            "title": "e-Residency",
-            "text": "Since 2014, anyone can apply for a digital Estonian identity."
+            "title": "電子居民",
+            "text": "自 2014 年起，世界各地的人都能申請愛沙尼亞的數位身分。"
           },
           {
-            "title": "i-Voting",
-            "text": "Voting online in national elections, since 2007."
+            "title": "網路投票",
+            "text": "自 2007 年起，全國性選舉開放網路投票。"
           },
           {
             "title": "Skype",
-            "text": "Built by Estonian engineers, launched in 2003."
+            "text": "由愛沙尼亞工程師開發，2003 年推出。"
           }
         ]
       },
@@ -524,47 +526,47 @@
   "media": {
     "media/tallinn.webp": {
       "name": "tallinn.webp",
-      "alt": "The towers of Tallinn’s Old Town under snow",
+      "alt": "白雪覆蓋的塔林舊城塔樓",
       "credit": "Ilya Orehov iliched · CC0 · Wikimedia Commons"
     },
     "media/tallinn-square.webp": {
       "name": "tallinn-square.webp",
-      "alt": "Tallinn’s Town Hall Square, with the Gothic town hall",
+      "alt": "塔林市政廳廣場與哥德式市政廳",
       "credit": "Unknown author · Public domain · Wikimedia Commons"
     },
     "media/robin.webp": {
       "name": "robin.webp",
-      "alt": "A small brown bird with an orange-red breast",
+      "alt": "胸前橘紅色的褐色小鳥",
       "credit": "Arjan Haverkamp · CC BY 2.0 · Wikimedia Commons"
     },
     "media/magpie.webp": {
       "name": "magpie.webp",
-      "alt": "A black and white bird with a long tail",
+      "alt": "尾巴細長的黑白色鳥",
       "credit": "Arnstein Rønning · CC BY 3.0 · Wikimedia Commons"
     },
     "media/kingfisher.webp": {
       "name": "kingfisher.webp",
-      "alt": "A small bright blue and orange bird with a long beak",
+      "alt": "長喙、羽色鮮藍與橘色的小鳥",
       "credit": "Alexis LOURS · CC BY 2.0 · Wikimedia Commons"
     },
     "media/swallow.webp": {
       "name": "swallow.webp",
-      "alt": "A slender blue-black bird with a red throat and forked tail",
+      "alt": "喉部紅色、尾巴分岔的修長藍黑色鳥",
       "credit": "Artur Mikołajewski · CC BY 3.0 · Wikimedia Commons"
     },
     "media/tartu.webp": {
       "name": "tartu.webp",
-      "alt": "The white columned main building of the University of Tartu",
+      "alt": "塔爾圖大學主樓的白色列柱",
       "credit": "blind.willow from Warszawa, Polska · CC BY 2.0 · Wikimedia Commons"
     },
     "media/song-festival.webp": {
       "name": "song-festival.webp",
-      "alt": "A huge crowd before the arched stage of the Song Festival grounds",
+      "alt": "合唱節拱形舞臺前的人潮",
       "credit": "Steve Jurvetson · CC BY 2.0 · Wikimedia Commons"
     },
     "media/kalevipoeg.webp": {
       "name": "kalevipoeg.webp",
-      "alt": "A drawing of Kalevipoeg wrestling the devil Vanapagan",
+      "alt": "卡列維之子與魔鬼瓦納帕甘角力的插畫",
       "credit": "Kristjan Raud · Public domain · Wikimedia Commons"
     }
   }

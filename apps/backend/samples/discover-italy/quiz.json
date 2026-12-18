@@ -2,10 +2,10 @@
   "format": "quizdock/quiz",
   "version": 11,
   "quiz": {
-    "title": "Discover Italy",
+    "title": "探索義大利",
     "slug": "discover-italy",
-    "description": "Sample quiz — geography, history and culture of Italy.",
-    "language": "en",
+    "description": "範例測驗｜一起認識義大利的地理、歷史與文化。",
+    "language": "zh-TW",
     "license": "CC-BY-4.0",
     "tags": [
       "geography",
@@ -13,7 +13,7 @@
       "culture",
       "italy"
     ],
-    "revision": 8,
+    "revision": 9,
     "feedbackEnabled": true,
     "cover": null
   },
@@ -23,7 +23,7 @@
       "layout": "welcome",
       "zones": {
         "title": "{title}",
-        "text": "Quick questions about *il Bel Paese* — from the Alps to Sicily."
+        "text": "從阿爾卑斯山到西西里島，一起探索美麗的義大利！"
       },
       "background": {
         "image": "media/colosseum.webp",
@@ -33,7 +33,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the capital of Italy?",
+      "prompt": "義大利的首都是哪座城市？",
       "mediaPosition": "behind",
       "config": {
         "timeLimitS": 20,
@@ -48,31 +48,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Rome, on the Tiber, has been Italy’s capital since 1871."
+            "text": "位於台伯河畔的羅馬自 1871 年起就是義大利首都。"
           }
         }
       ],
       "options": [
         {
-          "text": "Milan",
+          "text": "米蘭",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Rome",
+          "text": "羅馬",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Naples",
+          "text": "拿坡里",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Turin",
+          "text": "杜林",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -81,7 +81,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Italy completely surrounds two independent countries.",
+      "prompt": "有兩個獨立國家完全被義大利包圍。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -91,19 +91,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "San Marino and Vatican City are both enclaves within Italy."
+            "text": "聖馬利諾和梵蒂岡都是位於義大利境內的國中國。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -112,7 +112,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "In which year AD did Vesuvius bury Pompeii? Closest answer wins.",
+      "prompt": "維蘇威火山在西元幾年噴發，掩埋了龐貝城？答案最接近的人獲勝。",
       "mediaPosition": "left",
       "config": {
         "timeLimitS": 20,
@@ -130,21 +130,21 @@
           "kind": "hint",
           "offsetS": 10,
           "data": {
-            "text": "It was in the first century, under Emperor Titus.",
+            "text": "當時是西元一世紀，羅馬皇帝提圖斯在位。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "The eruption of AD 79 buried Pompeii under metres of ash."
+            "text": "西元 79 年火山爆發，數公尺厚的火山灰掩埋了龐貝城。"
           }
         }
       ]
     },
     {
       "type": "image_choice",
-      "prompt": "Which of these is the Leaning Tower of Pisa?",
+      "prompt": "哪座是比薩斜塔？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -154,35 +154,35 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The tower began to lean during its construction in the 12th century, on soft ground."
+            "text": "由於地基鬆軟，這座塔在 12 世紀興建期間就開始傾斜。"
           }
         }
       ],
       "options": [
         {
           "media": "media/big-ben.webp",
-          "alt": "A tall clock tower beside a Gothic palace",
+          "alt": "哥德式宮殿旁的高大鐘塔",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
           "media": "media/giralda.webp",
-          "alt": "A brick bell tower with a lattice pattern above a cathedral",
+          "alt": "大教堂上方有格紋的磚造鐘塔",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
           "media": "media/belem-tower.webp",
-          "alt": "A small stone fortress tower by a river",
+          "alt": "河邊的小型石造堡塔",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
           "media": "media/pisa-tower.webp",
-          "alt": "A round white marble bell tower with tiers of arches",
+          "alt": "層層拱廊環繞的白色大理石圓形鐘塔",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -191,7 +191,7 @@
     },
     {
       "type": "multiple_choice",
-      "prompt": "Which of these islands belong to Italy?",
+      "prompt": "哪些島嶼屬於義大利？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -201,31 +201,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Corsica, just north of Sardinia, belongs to France."
+            "text": "薩丁尼亞島北方的科西嘉島屬於法國。"
           }
         }
       ],
       "options": [
         {
-          "text": "Sicily",
+          "text": "西西里島",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Corsica",
+          "text": "科西嘉島",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Sardinia",
+          "text": "薩丁尼亞島",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Elba",
+          "text": "厄爾巴島",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -234,7 +234,7 @@
     },
     {
       "type": "text_input",
-      "prompt": "Which Italian city is built on more than 100 small islands in a lagoon?",
+      "prompt": "義大利哪座城市建在潟湖中的一百多座小島上？",
       "mediaPosition": "right",
       "config": {
         "timeLimitS": 20,
@@ -249,11 +249,13 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Venice’s islands are linked by around 400 bridges."
+            "text": "威尼斯的島嶼由約 400 座橋梁串聯。"
           }
         }
       ],
       "acceptedAnswers": [
+        "威尼斯",
+        "威尼斯市",
         "Venice",
         "Venezia"
       ]
@@ -265,8 +267,8 @@
         "columns": [
           {},
           {
-            "title": "Born in Naples",
-            "text": "Pizza Margherita wears the colours of the Italian flag: tomato, mozzarella and basil."
+            "title": "誕生於拿坡里",
+            "text": "瑪格麗特披薩以番茄、莫札瑞拉起司和羅勒，呈現義大利國旗的三種顏色。"
           }
         ]
       },
@@ -291,7 +293,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Who painted the ceiling of the Sistine Chapel?",
+      "prompt": "西斯汀禮拜堂的天頂畫出自誰之手？",
       "mediaPosition": "top",
       "config": {
         "timeLimitS": 20,
@@ -307,38 +309,38 @@
           "kind": "hint",
           "offsetS": 10,
           "data": {
-            "text": "He also sculpted the David in Florence.",
+            "text": "佛羅倫斯的《大衛像》也是他的作品。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "Michelangelo painted it between 1508 and 1512."
+            "text": "米開朗基羅於 1508 至 1512 年間繪製這幅天頂畫。"
           }
         }
       ],
       "options": [
         {
-          "text": "Raphael",
+          "text": "拉斐爾",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Leonardo da Vinci",
+          "text": "達文西",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Michelangelo",
+          "text": "米開朗基羅",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Botticelli",
+          "text": "波提切利",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -347,7 +349,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Order these Italian cities from north to south.",
+      "prompt": "請將這些義大利城市由北到南排列。",
       "config": {
         "timeLimitS": 30,
         "pointsMode": "standard",
@@ -355,28 +357,28 @@
       },
       "options": [
         {
-          "text": "Rome",
+          "text": "羅馬",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "correctOrderIndex": 2
         },
         {
-          "text": "Milan",
+          "text": "米蘭",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "correctOrderIndex": 0
         },
         {
-          "text": "Palermo",
+          "text": "巴勒摩",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "correctOrderIndex": 3
         },
         {
-          "text": "Florence",
+          "text": "佛羅倫斯",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -386,7 +388,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Which is the longest river in Italy?",
+      "prompt": "義大利最長的河川是哪一條？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "double",
@@ -403,33 +405,33 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Po flows about 650 km from the Alps to the Adriatic Sea."
+            "text": "波河從阿爾卑斯山流向亞得里亞海，全長約 650 公里。"
           }
         }
       ],
       "options": [
         {
-          "text": "Tiber",
+          "text": "台伯河",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Arno",
+          "text": "阿諾河",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Adige",
+          "text": "阿迪傑河",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Po",
+          "text": "波河",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -438,7 +440,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "In which city is the famous opera house La Scala?",
+      "prompt": "著名的史卡拉歌劇院位於哪座城市？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -448,31 +450,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "La Scala opened in Milan in 1778."
+            "text": "史卡拉歌劇院於 1778 年在米蘭開幕。"
           }
         }
       ],
       "options": [
         {
-          "text": "Milan",
+          "text": "米蘭",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Venice",
+          "text": "威尼斯",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Rome",
+          "text": "羅馬",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Naples",
+          "text": "拿坡里",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -481,7 +483,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "The Tiber is the river that flows through Milan.",
+      "prompt": "流經米蘭的河流是台伯河。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -491,19 +493,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Tiber flows through Rome; Milan lies in the plain of the Po."
+            "text": "台伯河流經羅馬，米蘭則位於波河平原。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
@@ -512,7 +514,7 @@
     },
     {
       "type": "poll",
-      "prompt": "Which Italian treat would you pick?",
+      "prompt": "你最想品嚐哪種義大利美食？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -520,25 +522,25 @@
       },
       "options": [
         {
-          "text": "Pizza",
+          "text": "披薩",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Pasta",
+          "text": "義大利麵",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Risotto",
+          "text": "燉飯",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Gelato",
+          "text": "義式冰淇淋",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -549,7 +551,7 @@
       "type": "slide",
       "layout": "title",
       "zones": {
-        "title": "Grazie e arrivederci!"
+        "title": "謝謝大家，下次見！"
       },
       "background": {
         "gradient": {
@@ -567,52 +569,52 @@
   "media": {
     "media/colosseum.webp": {
       "name": "colosseum.webp",
-      "alt": "The Colosseum in Rome, its arches lit at dusk",
+      "alt": "黃昏時拱門亮起燈光的羅馬競技場",
       "credit": "Wilfredor · CC0 · Wikimedia Commons"
     },
     "media/rome.webp": {
       "name": "rome.webp",
-      "alt": "The Tiber in Rome, with an arched bridge and a great dome behind",
+      "alt": "羅馬的台伯河與拱橋，後方是巨大的圓頂",
       "credit": "Jean-Pol GRANDMONT · CC BY 3.0 · Wikimedia Commons"
     },
     "media/vesuvius.webp": {
       "name": "vesuvius.webp",
-      "alt": "Mount Vesuvius rising beyond the ruined walls of Pompeii",
+      "alt": "龐貝城斷垣殘壁後方的維蘇威火山",
       "credit": "Jebulon · CC0 · Wikimedia Commons"
     },
     "media/big-ben.webp": {
       "name": "big-ben.webp",
-      "alt": "A tall clock tower beside a Gothic palace",
+      "alt": "哥德式宮殿旁的高大鐘塔",
       "credit": "CAPTAIN RAJU · CC0 · Wikimedia Commons"
     },
     "media/giralda.webp": {
       "name": "giralda.webp",
-      "alt": "A brick bell tower with a lattice pattern above a cathedral",
+      "alt": "大教堂上方有格紋的磚造鐘塔",
       "credit": "Daderot · CC0 · Wikimedia Commons"
     },
     "media/belem-tower.webp": {
       "name": "belem-tower.webp",
-      "alt": "A small stone fortress tower by a river",
+      "alt": "河邊的小型石造堡塔",
       "credit": "Neil · CC BY 2.0 · Wikimedia Commons"
     },
     "media/pisa-tower.webp": {
       "name": "pisa-tower.webp",
-      "alt": "A round white marble bell tower with tiers of arches",
+      "alt": "層層拱廊環繞的白色大理石圓形鐘塔",
       "credit": "Julian Lupyan · CC0 · Wikimedia Commons"
     },
     "media/venice.webp": {
       "name": "venice.webp",
-      "alt": "A gondola on the Grand Canal in Venice, a domed church behind",
+      "alt": "威尼斯大運河上的貢多拉船，後方有圓頂教堂",
       "credit": "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     },
     "media/pizza.webp": {
       "name": "pizza.webp",
-      "alt": "A pizza topped with tomatoes, mozzarella and basil leaves",
+      "alt": "鋪著番茄、莫札瑞拉起司與羅勒葉的披薩",
       "credit": "jeffreyw · CC BY 2.0 · Wikimedia Commons"
     },
     "media/sistine-ceiling.webp": {
       "name": "sistine-ceiling.webp",
-      "alt": "The painted ceiling of the Sistine Chapel, full of figures",
+      "alt": "西斯汀禮拜堂畫滿人物的天頂畫",
       "credit": "Aaron Logan · CC BY 2.5 · Wikimedia Commons"
     }
   }

@@ -2,10 +2,10 @@
   "format": "quizdock/quiz",
   "version": 11,
   "quiz": {
-    "title": "Discover Brazil",
+    "title": "探索巴西",
     "slug": "discover-brazil",
-    "description": "Sample quiz — geography, history and culture of Brazil.",
-    "language": "en",
+    "description": "範例測驗｜一起認識巴西的地理、歷史與文化。",
+    "language": "zh-TW",
     "license": "CC-BY-4.0",
     "tags": [
       "geography",
@@ -13,7 +13,7 @@
       "culture",
       "brazil"
     ],
-    "revision": 1,
+    "revision": 2,
     "feedbackEnabled": true,
     "cover": null
   },
@@ -23,7 +23,7 @@
       "layout": "welcome",
       "zones": {
         "title": "{title}",
-        "text": "Quick questions about *Brasil* — from the Amazon to the beaches of Rio."
+        "text": "從亞馬遜雨林到里約海灘，一起探索巴西！"
       },
       "background": {
         "image": "media/rio.webp",
@@ -33,7 +33,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the capital of Brazil?",
+      "prompt": "巴西的首都是哪座城市？",
       "mediaPosition": "behind",
       "config": {
         "timeLimitS": 20,
@@ -48,31 +48,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Brasília, built from scratch, replaced Rio de Janeiro as the capital in 1960."
+            "text": "巴西利亞是從零規劃興建的城市，1960 年取代里約熱內盧成為首都。"
           }
         }
       ],
       "options": [
         {
-          "text": "Rio de Janeiro",
+          "text": "里約熱內盧",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "São Paulo",
+          "text": "聖保羅",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Salvador",
+          "text": "薩爾瓦多",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Brasília",
+          "text": "巴西利亞",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -81,7 +81,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Brazil’s official language is Spanish.",
+      "prompt": "巴西的官方語言是西班牙語。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -91,19 +91,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Brazil’s official language is Portuguese."
+            "text": "巴西的官方語言是葡萄牙語。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
@@ -112,7 +112,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "How many states does Brazil have?",
+      "prompt": "巴西共有幾個州？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -124,14 +124,14 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Brazil has 26 states, plus the Federal District around Brasília."
+            "text": "巴西有 26 個州，另有首都巴西利亞所在的聯邦區。"
           }
         }
       ]
     },
     {
       "type": "image_choice",
-      "prompt": "Which of these birds is a toucan?",
+      "prompt": "哪張照片裡的是巨嘴鳥？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -141,35 +141,35 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The toco toucan lives in Brazil’s forests and savannas; hornbills live in Africa and Asia."
+            "text": "大巨嘴鳥棲息在巴西的森林和熱帶草原，犀鳥則分布於非洲和亞洲。"
           }
         }
       ],
       "options": [
         {
           "media": "media/macaw.webp",
-          "alt": "A large red parrot with blue and yellow wings",
+          "alt": "翅膀帶有藍色和黃色的大型紅鸚鵡",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
           "media": "media/toucan.webp",
-          "alt": "A black bird with a white throat and a huge orange beak",
+          "alt": "喉部白色、長著巨大橘色鳥喙的黑鳥",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
           "media": "media/puffin.webp",
-          "alt": "A small black and white seabird with a striped orange beak",
+          "alt": "橘色鳥喙有條紋的黑白小海鳥",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
           "media": "media/hornbill.webp",
-          "alt": "A large black bird with a curved beak topped by a horn-like casque",
+          "alt": "彎喙上方有角狀突起的大型黑鳥",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -178,7 +178,7 @@
     },
     {
       "type": "multiple_choice",
-      "prompt": "Which of these countries share a border with Brazil?",
+      "prompt": "哪些國家與巴西接壤？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -188,31 +188,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Chile and Ecuador are the only South American countries that do not border Brazil."
+            "text": "南美洲只有智利和厄瓜多沒有與巴西接壤。"
           }
         }
       ],
       "options": [
         {
-          "text": "Argentina",
+          "text": "阿根廷",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Chile",
+          "text": "智利",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Peru",
+          "text": "秘魯",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Colombia",
+          "text": "哥倫比亞",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -221,7 +221,7 @@
     },
     {
       "type": "text_input",
-      "prompt": "What is the name of the statue that overlooks Rio de Janeiro from Corcovado?",
+      "prompt": "從科科瓦多山俯瞰里約熱內盧的雕像叫什麼名字？",
       "mediaPosition": "left",
       "config": {
         "timeLimitS": 20,
@@ -236,11 +236,16 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Christ the Redeemer, finished in 1931, stands about 30 m tall."
+            "text": "救世基督像於 1931 年落成，像身高約 30 公尺。"
           }
         }
       ],
       "acceptedAnswers": [
+        "救世基督像",
+        "里約基督像",
+        "基督像",
+        "基督救世主像",
+        "救世主基督像",
         "Christ the Redeemer",
         "Cristo Redentor",
         "Christ Redeemer"
@@ -252,8 +257,8 @@
       "zones": {
         "columns": [
           {
-            "title": "The Amazon",
-            "text": "About 60% of the Amazon rainforest, the largest tropical rainforest on Earth, lies in Brazil."
+            "title": "亞馬遜雨林",
+            "text": "亞馬遜雨林是全球最大的熱帶雨林，約六成位於巴西境內。"
           }
         ]
       },
@@ -278,7 +283,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Which river carries more water than any other in the world?",
+      "prompt": "世界上流量最大的河川是哪一條？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -289,38 +294,38 @@
           "kind": "hint",
           "offsetS": 10,
           "data": {
-            "text": "It shares its name with a rainforest.",
+            "text": "它和一片雨林同名。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "The Amazon carries about a fifth of all the river water that reaches the oceans."
+            "text": "全球河川流入海洋的水量中，約五分之一來自亞馬遜河。"
           }
         }
       ],
       "options": [
         {
-          "text": "Nile",
+          "text": "尼羅河",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Amazon",
+          "text": "亞馬遜河",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Paraná",
+          "text": "巴拉那河",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Mississippi",
+          "text": "密西西比河",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -329,7 +334,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Order these Brazilian cities from north to south.",
+      "prompt": "請將這些巴西城市由北到南排列。",
       "config": {
         "timeLimitS": 30,
         "pointsMode": "standard",
@@ -337,28 +342,28 @@
       },
       "options": [
         {
-          "text": "Rio de Janeiro",
+          "text": "里約熱內盧",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "correctOrderIndex": 2
         },
         {
-          "text": "Manaus",
+          "text": "瑪瑙斯",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "correctOrderIndex": 0
         },
         {
-          "text": "Porto Alegre",
+          "text": "阿雷格里港",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "correctOrderIndex": 3
         },
         {
-          "text": "Salvador",
+          "text": "薩爾瓦多",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -368,7 +373,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "How many times has Brazil won the men’s FIFA World Cup?",
+      "prompt": "巴西拿過幾次男子世界盃足球賽冠軍？",
       "mediaPosition": "right",
       "config": {
         "timeLimitS": 20,
@@ -390,7 +395,7 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Brazil won in 1958, 1962, 1970, 1994 and 2002 — Pelé won the first three."
+            "text": "巴西在 1958、1962、1970、1994 和 2002 年奪冠，球王比利參與了前三次奪冠。"
           }
         }
       ],
@@ -425,7 +430,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Rio’s Carnival takes place just before Lent.",
+      "prompt": "里約嘉年華在四旬期開始前舉行。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -435,19 +440,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Carnival ends on Ash Wednesday, the first day of Lent."
+            "text": "嘉年華在四旬期的第一天「聖灰星期三」落幕。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -456,7 +461,7 @@
     },
     {
       "type": "poll",
-      "prompt": "Which Brazilian experience would you pick?",
+      "prompt": "你最想體驗巴西的哪一面？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -464,25 +469,25 @@
       },
       "options": [
         {
-          "text": "Carnival in Rio",
+          "text": "參加里約嘉年華",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "The Iguaçu Falls",
+          "text": "欣賞伊瓜蘇瀑布",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "The Amazon rainforest",
+          "text": "探索亞馬遜雨林",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "The beaches of Bahia",
+          "text": "漫步巴伊亞海灘",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -495,12 +500,12 @@
       "zones": {
         "columns": [
           {
-            "title": "Iguaçu Falls",
-            "text": "About 275 waterfalls on the border with Argentina."
+            "title": "伊瓜蘇瀑布",
+            "text": "位於巴西與阿根廷邊界，由約 275 道瀑布組成。"
           },
           {
-            "title": "Pantanal",
-            "text": "The largest tropical wetland on Earth, home to jaguars and caimans."
+            "title": "潘塔納爾濕地",
+            "text": "全球最大的熱帶濕地，也是美洲豹和凱門鱷的家。"
           }
         ]
       },
@@ -520,47 +525,47 @@
   "media": {
     "media/rio.webp": {
       "name": "rio.webp",
-      "alt": "Sugarloaf Mountain above the bay, with its cable car",
+      "alt": "海灣旁的糖麵包山與纜車",
       "credit": "Helder Ribeiro from Campinas, Brazil. · CC BY 2.0 · Wikimedia Commons"
     },
     "media/brasilia.webp": {
       "name": "brasilia.webp",
-      "alt": "The twin towers and domes of the National Congress in Brasília",
+      "alt": "巴西利亞國會大廈的雙塔與圓頂",
       "credit": "Ray Fernandes · CC BY 3.0 · Wikimedia Commons"
     },
     "media/macaw.webp": {
       "name": "macaw.webp",
-      "alt": "A large red parrot with blue and yellow wings",
+      "alt": "翅膀帶有藍色和黃色的大型紅鸚鵡",
       "credit": "Hamilton Furtado · CC BY 3.0 · Wikimedia Commons"
     },
     "media/toucan.webp": {
       "name": "toucan.webp",
-      "alt": "A black bird with a white throat and a huge orange beak",
+      "alt": "喉部白色、長著巨大橘色鳥喙的黑鳥",
       "credit": "Anagoria · CC BY 3.0 · Wikimedia Commons"
     },
     "media/puffin.webp": {
       "name": "puffin.webp",
-      "alt": "A small black and white seabird with a striped orange beak",
+      "alt": "橘色鳥喙有條紋的黑白小海鳥",
       "credit": "Boaworm · CC BY 3.0 · Wikimedia Commons"
     },
     "media/hornbill.webp": {
       "name": "hornbill.webp",
-      "alt": "A large black bird with a curved beak topped by a horn-like casque",
+      "alt": "彎喙上方有角狀突起的大型黑鳥",
       "credit": "Crosa · CC BY 2.0 · Wikimedia Commons"
     },
     "media/christ.webp": {
       "name": "christ.webp",
-      "alt": "The statue of Christ the Redeemer against the sky",
+      "alt": "天空映襯下的救世基督像",
       "credit": "AHLN · CC BY 2.0 · Wikimedia Commons"
     },
     "media/amazon.webp": {
       "name": "amazon.webp",
-      "alt": "Rainforest stretching to the horizon along a river",
+      "alt": "沿河延伸到天際的雨林",
       "credit": "James Martins · CC BY 3.0 · Wikimedia Commons"
     },
     "media/pele.webp": {
       "name": "pele.webp",
-      "alt": "Pelé running with the ball in a match, in 1960",
+      "alt": "比利在 1960 年的比賽中帶球奔跑",
       "credit": "AFP/SCANPIX · Public domain · Wikimedia Commons"
     }
   }

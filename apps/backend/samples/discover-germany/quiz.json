@@ -2,10 +2,10 @@
   "format": "quizdock/quiz",
   "version": 11,
   "quiz": {
-    "title": "Discover Germany",
+    "title": "探索德國",
     "slug": "discover-germany",
-    "description": "Sample quiz — geography, history and culture of Germany.",
-    "language": "en",
+    "description": "範例測驗｜一起認識德國的地理、歷史與文化。",
+    "language": "zh-TW",
     "license": "CC-BY-4.0",
     "tags": [
       "geography",
@@ -13,7 +13,7 @@
       "culture",
       "germany"
     ],
-    "revision": 8,
+    "revision": 9,
     "feedbackEnabled": true,
     "cover": null
   },
@@ -23,7 +23,7 @@
       "layout": "welcome",
       "zones": {
         "title": "{title}",
-        "text": "Quick questions about *Deutschland* — from the Baltic coast to the Bavarian Alps."
+        "text": "從波羅的海沿岸到巴伐利亞阿爾卑斯山區，一起探索德國！"
       },
       "background": {
         "image": "media/brandenburg-gate-night.webp",
@@ -33,7 +33,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the capital of Germany?",
+      "prompt": "德國的首都是哪座城市？",
       "mediaPosition": "behind",
       "config": {
         "timeLimitS": 20,
@@ -48,31 +48,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Berlin became the capital of reunified Germany in 1990."
+            "text": "1990 年兩德統一後，柏林成為首都。"
           }
         }
       ],
       "options": [
         {
-          "text": "Munich",
+          "text": "慕尼黑",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Bonn",
+          "text": "波昂",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Hamburg",
+          "text": "漢堡",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Berlin",
+          "text": "柏林",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -81,7 +81,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Germany shares a land border with nine countries.",
+      "prompt": "德國與九個國家有陸地邊界。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -91,19 +91,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Its neighbours are Denmark, Poland, Czechia, Austria, Switzerland, France, Luxembourg, Belgium and the Netherlands."
+            "text": "鄰國包括丹麥、波蘭、捷克、奧地利、瑞士、法國、盧森堡、比利時和荷蘭。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -112,7 +112,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "How tall is the Zugspitze, the highest mountain in Germany, in metres? Closest answer wins.",
+      "prompt": "德國最高峰楚格峰海拔幾公尺？答案最接近的人獲勝。",
       "mediaPosition": "left",
       "config": {
         "timeLimitS": 30,
@@ -129,14 +129,14 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Zugspitze, on the border with Austria, rises to 2,962 m."
+            "text": "楚格峰位於德奧邊界，海拔 2,962 公尺。"
           }
         }
       ]
     },
     {
       "type": "image_choice",
-      "prompt": "Which of these is Neuschwanstein Castle?",
+      "prompt": "哪張照片拍的是新天鵝堡？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -146,35 +146,35 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Neuschwanstein was built in Bavaria for King Ludwig II, from 1869."
+            "text": "新天鵝堡位於巴伐利亞，1869 年奉國王路德維希二世之命興建。"
           }
         }
       ],
       "options": [
         {
           "media": "media/chambord.webp",
-          "alt": "A Renaissance château with round towers and many chimneys",
+          "alt": "有圓塔和許多煙囪的文藝復興時期城堡",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
           "media": "media/himeji.webp",
-          "alt": "A white Japanese castle with layered roofs behind pine trees",
+          "alt": "松樹後方屋頂層疊的白色日式城堡",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
           "media": "media/neuschwanstein.webp",
-          "alt": "A white castle with slender turrets on a wooded hillside",
+          "alt": "林木茂密的山坡上，白色城堡有細長尖塔",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
           "media": "media/bran.webp",
-          "alt": "A castle with red-tiled towers above a forest",
+          "alt": "森林上方有紅瓦塔樓的城堡",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -183,7 +183,7 @@
     },
     {
       "type": "multiple_choice",
-      "prompt": "Which of these composers were born in Germany?",
+      "prompt": "哪些作曲家出生於德國？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -193,31 +193,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Mozart was born in Salzburg, now in Austria."
+            "text": "莫札特出生於今日奧地利的薩爾斯堡。"
           }
         }
       ],
       "options": [
         {
-          "text": "Johann Sebastian Bach",
+          "text": "巴哈",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Wolfgang Amadeus Mozart",
+          "text": "莫札特",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Ludwig van Beethoven",
+          "text": "貝多芬",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Johannes Brahms",
+          "text": "布拉姆斯",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -226,7 +226,7 @@
     },
     {
       "type": "text_input",
-      "prompt": "Which German city hosts the Oktoberfest every year?",
+      "prompt": "德國哪座城市每年舉辦知名的十月啤酒節？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -237,18 +237,20 @@
           "kind": "hint",
           "offsetS": 10,
           "data": {
-            "text": "It is the capital of Bavaria.",
+            "text": "它是巴伐利亞邦的首府。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "Munich’s Oktoberfest was first held in 1810, for a royal wedding."
+            "text": "慕尼黑啤酒節最早於 1810 年為慶祝皇室婚禮而舉辦。"
           }
         }
       ],
       "acceptedAnswers": [
+        "慕尼黑",
+        "慕尼黑市",
         "Munich",
         "München",
         "Muenchen"
@@ -258,8 +260,8 @@
       "type": "slide",
       "layout": "titleTextMedia",
       "zones": {
-        "title": "Christmas markets",
-        "text": "Through Advent, wooden stalls fill town squares with gingerbread, candles and carols."
+        "title": "耶誕市集",
+        "text": "將臨期一到，城鎮廣場擺滿木造攤位，飄著薑餅香、閃著燭光，還能聽見耶誕頌歌。"
       },
       "background": {
         "gradient": {
@@ -282,7 +284,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Who printed books in Europe with movable metal type in the 15th century?",
+      "prompt": "15 世紀時，誰在歐洲使用金屬活字印書？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -292,31 +294,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Johannes Gutenberg printed his famous Bible in Mainz in the 1450s."
+            "text": "古騰堡於 1450 年代在美因茲印製著名的《古騰堡聖經》。"
           }
         }
       ],
       "options": [
         {
-          "text": "Martin Luther",
+          "text": "馬丁路德",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Johannes Gutenberg",
+          "text": "古騰堡",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Albrecht Dürer",
+          "text": "杜勒",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Johann Wolfgang von Goethe",
+          "text": "歌德",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -329,16 +331,16 @@
       "zones": {
         "columns": [
           {
-            "title": "Printing press",
-            "text": "Johannes Gutenberg, in Mainz, around 1450."
+            "title": "印刷機",
+            "text": "約 1450 年，古騰堡在美因茲研製。"
           },
           {
-            "title": "Motor car",
-            "text": "Carl Benz’s *Patent-Motorwagen*, in 1886."
+            "title": "汽車",
+            "text": "卡爾・賓士於 1886 年取得汽車專利。"
           },
           {
-            "title": "Aspirin",
-            "text": "First made at Bayer, in 1897."
+            "title": "阿斯匹靈",
+            "text": "拜耳公司於 1897 年製成。"
           }
         ]
       },
@@ -356,7 +358,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Order these German cities from north to south.",
+      "prompt": "請將這些德國城市由北到南排列。",
       "config": {
         "timeLimitS": 30,
         "pointsMode": "standard",
@@ -364,28 +366,28 @@
       },
       "options": [
         {
-          "text": "Munich",
+          "text": "慕尼黑",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "correctOrderIndex": 3
         },
         {
-          "text": "Hamburg",
+          "text": "漢堡",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "correctOrderIndex": 0
         },
         {
-          "text": "Frankfurt",
+          "text": "法蘭克福",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "correctOrderIndex": 2
         },
         {
-          "text": "Berlin",
+          "text": "柏林",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -395,7 +397,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Which sea washes Germany’s northern coast, along with the North Sea?",
+      "prompt": "除了北海，德國北部還瀕臨哪片海？",
       "mediaPosition": "top",
       "config": {
         "timeLimitS": 20,
@@ -417,32 +419,32 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The chalk cliffs of Rügen, Germany’s largest island, rise above the Baltic Sea."
+            "text": "德國最大島嶼呂根島的白堊岩峭壁聳立在波羅的海岸邊。"
           }
         }
       ],
       "options": [
         {
-          "text": "Baltic Sea",
+          "text": "波羅的海",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Black Sea",
+          "text": "黑海",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Adriatic Sea",
+          "text": "亞得里亞海",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Mediterranean Sea",
+          "text": "地中海",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -452,7 +454,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Hamburg is the largest city in Germany.",
+      "prompt": "漢堡是德國最大的城市。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -462,19 +464,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Berlin is the largest city in Germany; Hamburg comes second."
+            "text": "柏林是德國第一大城，漢堡排名第二。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
@@ -483,7 +485,7 @@
     },
     {
       "type": "poll",
-      "prompt": "Which German experience would you pick?",
+      "prompt": "到德國旅行，你最想體驗哪一項活動？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -491,25 +493,25 @@
       },
       "options": [
         {
-          "text": "A Christmas market",
+          "text": "逛耶誕市集",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "A castle tour",
+          "text": "參觀古堡",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Hiking in the Black Forest",
+          "text": "到黑森林健行",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "A cruise on the Rhine",
+          "text": "搭船遊萊茵河",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -520,47 +522,47 @@
   "media": {
     "media/brandenburg-gate-night.webp": {
       "name": "brandenburg-gate-night.webp",
-      "alt": "The Brandenburg Gate lit up at night",
+      "alt": "夜間點燈的布蘭登堡門",
       "credit": "Leonhard Lenz · CC0 · Wikimedia Commons"
     },
     "media/berlin.webp": {
       "name": "berlin.webp",
-      "alt": "The Berlin TV tower rising above the river Spree",
+      "alt": "施普雷河畔的柏林電視塔",
       "credit": "Andreas Praefcke · CC BY 3.0 · Wikimedia Commons"
     },
     "media/zugspitze.webp": {
       "name": "zugspitze.webp",
-      "alt": "Rocky Alpine peaks above a green lake and a forest",
+      "alt": "翠綠湖泊和森林上方的阿爾卑斯山岩峰",
       "credit": "Octagon · CC BY 3.0 · Wikimedia Commons"
     },
     "media/chambord.webp": {
       "name": "chambord.webp",
-      "alt": "A Renaissance château with round towers and many chimneys",
+      "alt": "有圓塔和許多煙囪的文藝復興時期城堡",
       "credit": "xiquinhosilva · CC BY 2.0 · Wikimedia Commons"
     },
     "media/himeji.webp": {
       "name": "himeji.webp",
-      "alt": "A white Japanese castle with layered roofs behind pine trees",
+      "alt": "松樹後方屋頂層疊的白色日式城堡",
       "credit": "Jakub Hałun · CC BY 4.0 · Wikimedia Commons"
     },
     "media/neuschwanstein.webp": {
       "name": "neuschwanstein.webp",
-      "alt": "A white castle with slender turrets on a wooded hillside",
+      "alt": "林木茂密的山坡上，白色城堡有細長尖塔",
       "credit": "Wilfredor · CC0 · Wikimedia Commons"
     },
     "media/bran.webp": {
       "name": "bran.webp",
-      "alt": "A castle with red-tiled towers above a forest",
+      "alt": "森林上方有紅瓦塔樓的城堡",
       "credit": "Calatorinlume · CC0 · Wikimedia Commons"
     },
     "media/ruegen.webp": {
       "name": "ruegen.webp",
-      "alt": "White chalk cliffs above the sea, among autumn trees",
+      "alt": "秋林間俯瞰海面的白堊岩峭壁",
       "credit": "Lars0001 · Public domain · Wikimedia Commons"
     },
     "media/christmas-market.webp": {
       "name": "christmas-market.webp",
-      "alt": "Wooden Christmas market stalls lit with lights at dusk",
+      "alt": "黃昏時點亮燈飾的耶誕市集木攤",
       "credit": "Daderot · CC0 · Wikimedia Commons"
     }
   }

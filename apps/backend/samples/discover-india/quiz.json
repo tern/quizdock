@@ -2,10 +2,10 @@
   "format": "quizdock/quiz",
   "version": 11,
   "quiz": {
-    "title": "Discover India",
+    "title": "探索印度",
     "slug": "discover-india",
-    "description": "Sample quiz — geography, history and culture of India.",
-    "language": "en",
+    "description": "範例測驗｜一起認識印度的地理、歷史與文化。",
+    "language": "zh-TW",
     "license": "CC-BY-4.0",
     "tags": [
       "geography",
@@ -13,7 +13,7 @@
       "culture",
       "india"
     ],
-    "revision": 8,
+    "revision": 9,
     "feedbackEnabled": true,
     "cover": null
   },
@@ -23,7 +23,7 @@
       "layout": "welcome",
       "zones": {
         "title": "{title}",
-        "text": "Quick questions about *Bhārat* — from the Himalayas to the backwaters of Kerala."
+        "text": "從喜馬拉雅山到喀拉拉邦的潟湖水道，一起探索印度！"
       },
       "background": {
         "image": "media/taj-mahal.webp",
@@ -33,7 +33,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the capital of India?",
+      "prompt": "印度的首都是哪座城市？",
       "mediaPosition": "right",
       "config": {
         "timeLimitS": 20,
@@ -48,31 +48,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "New Delhi, part of the vast Delhi metropolis, is the seat of India’s government."
+            "text": "新德里位於德里都會區內，是印度中央政府所在地。"
           }
         }
       ],
       "options": [
         {
-          "text": "Mumbai",
+          "text": "孟買",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "New Delhi",
+          "text": "新德里",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Kolkata",
+          "text": "加爾各答",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Bengaluru",
+          "text": "班加羅爾",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -81,7 +81,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "The Bengal tiger is India’s national animal.",
+      "prompt": "孟加拉虎是印度的國獸。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -91,19 +91,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "India is home to most of the world’s wild tigers."
+            "text": "全球大多數野生老虎都生活在印度。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -112,7 +112,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "How tall is the Qutb Minar, in metres? Closest answer wins.",
+      "prompt": "古德卜塔高幾公尺？答案最接近的人獲勝。",
       "mediaPosition": "left",
       "config": {
         "timeLimitS": 30,
@@ -129,14 +129,14 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Begun around 1200 in Delhi, the red-sandstone tower rises about 73 m."
+            "text": "這座紅砂岩塔約於 1200 年在德里動工，高約 73 公尺。"
           }
         }
       ]
     },
     {
       "type": "image_choice",
-      "prompt": "Which of these monuments is the Taj Mahal?",
+      "prompt": "哪座建築是泰姬瑪哈陵？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -146,35 +146,35 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Emperor Shah Jahan built it in Agra in the 17th century, in memory of his wife Mumtaz Mahal."
+            "text": "17 世紀，沙賈汗為了紀念愛妻慕塔芝瑪哈，在阿格拉興建這座陵墓。"
           }
         }
       ],
       "options": [
         {
           "media": "media/sacre-coeur.webp",
-          "alt": "A white basilica with domes on top of a hill, behind trees",
+          "alt": "山丘樹林後方的白色圓頂大教堂",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
           "media": "media/us-capitol.webp",
-          "alt": "A white columned building with a large dome, in the morning light",
+          "alt": "晨光中有列柱和大圓頂的白色建築",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
           "media": "media/st-pauls.webp",
-          "alt": "A grey stone dome with a golden cross on top, above a ring of columns",
+          "alt": "環形列柱上的灰色石造圓頂，頂端有金色十字架",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
           "media": "media/taj-mahal-choice.webp",
-          "alt": "A white marble mausoleum with a great dome and four minarets, beside a river",
+          "alt": "河畔的白色大理石陵墓，有大圓頂和四座尖塔",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -183,7 +183,7 @@
     },
     {
       "type": "multiple_choice",
-      "prompt": "Which of these are Indian dishes?",
+      "prompt": "哪些是印度料理？",
       "mediaPosition": "top",
       "config": {
         "timeLimitS": 20,
@@ -198,31 +198,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Paella is a rice dish from Valencia, in Spain."
+            "text": "西班牙燉飯源自西班牙的瓦倫西亞。"
           }
         }
       ],
       "options": [
         {
-          "text": "Biryani",
+          "text": "印度香料炊飯",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Paella",
+          "text": "西班牙燉飯",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Masala dosa",
+          "text": "南印度香料薄餅",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Butter chicken",
+          "text": "奶油雞",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -231,7 +231,7 @@
     },
     {
       "type": "text_input",
-      "prompt": "Which sacred river flows past the ghats of Varanasi?",
+      "prompt": "哪條聖河流經瓦拉納西的河壇？",
       "mediaPosition": "behind",
       "config": {
         "timeLimitS": 20,
@@ -246,11 +246,13 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Pilgrims bathe in the Ganges — the Ganga — from Varanasi’s riverside steps."
+            "text": "朝聖者沿著瓦拉納西河岸的石階走入恆河沐浴。"
           }
         }
       ],
       "acceptedAnswers": [
+        "恆河",
+        "恒河",
         "Ganges",
         "Ganga"
       ]
@@ -261,8 +263,8 @@
       "zones": {
         "columns": [
           {
-            "title": "Tea country",
-            "text": "In the Himalayan foothills, *Darjeeling* gives its name to one of the world’s most famous teas."
+            "title": "茶鄉風光",
+            "text": "喜馬拉雅山麓的大吉嶺，正是世界名茶大吉嶺紅茶的產地。"
           }
         ]
       },
@@ -287,7 +289,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Which desert lies in north-western India?",
+      "prompt": "哪座沙漠位於印度西北部？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -304,32 +306,32 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Thar, or Great Indian Desert, covers a large part of Rajasthan."
+            "text": "塔爾沙漠又稱大印度沙漠，涵蓋拉賈斯坦邦大部分地區。"
           }
         }
       ],
       "options": [
         {
-          "text": "Gobi",
+          "text": "戈壁沙漠",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Kalahari",
+          "text": "喀拉哈里沙漠",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Thar",
+          "text": "塔爾沙漠",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Atacama",
+          "text": "阿塔卡馬沙漠",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -339,7 +341,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Order these Indian cities from north to south.",
+      "prompt": "請將這些印度城市由北到南排列。",
       "config": {
         "timeLimitS": 30,
         "pointsMode": "standard",
@@ -347,28 +349,28 @@
       },
       "options": [
         {
-          "text": "Kochi",
+          "text": "科欽",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "correctOrderIndex": 3
         },
         {
-          "text": "Delhi",
+          "text": "德里",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "correctOrderIndex": 0
         },
         {
-          "text": "Bengaluru",
+          "text": "班加羅爾",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "correctOrderIndex": 2
         },
         {
-          "text": "Kolkata",
+          "text": "加爾各答",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -378,7 +380,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Which Indian city is the home of Bollywood?",
+      "prompt": "印度哪座城市是寶萊塢的所在地？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "double",
@@ -389,38 +391,38 @@
           "kind": "hint",
           "offsetS": 10,
           "data": {
-            "text": "The B stands for its former name, Bombay.",
+            "text": "英文名稱 Bollywood 的 B 來自這座城市的舊稱 Bombay。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "The name blends Bombay, Mumbai’s former name, with Hollywood."
+            "text": "寶萊塢的英文名稱結合了孟買舊稱 Bombay 和好萊塢 Hollywood。"
           }
         }
       ],
       "options": [
         {
-          "text": "Chennai",
+          "text": "清奈",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Kolkata",
+          "text": "加爾各答",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Hyderabad",
+          "text": "海德拉巴",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Mumbai",
+          "text": "孟買",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -429,7 +431,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "The Ganges flows into the Arabian Sea.",
+      "prompt": "恆河注入阿拉伯海。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -439,19 +441,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Ganges ends in the Bay of Bengal, through a vast delta."
+            "text": "恆河流經廣大的三角洲，最後注入孟加拉灣。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
@@ -460,7 +462,7 @@
     },
     {
       "type": "poll",
-      "prompt": "Which Indian experience would you pick?",
+      "prompt": "到印度旅行，你最想體驗哪一項活動？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -468,25 +470,25 @@
       },
       "options": [
         {
-          "text": "Sunrise at the Taj Mahal",
+          "text": "在泰姬瑪哈陵看日出",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Houseboat in Kerala",
+          "text": "住喀拉拉邦的船屋",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Camel ride in the Thar",
+          "text": "在塔爾沙漠騎駱駝",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Tea in Darjeeling",
+          "text": "到大吉嶺品茶",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -497,8 +499,8 @@
       "type": "slide",
       "layout": "quote",
       "zones": {
-        "text": "Satyameva Jayate — truth alone triumphs.",
-        "source": "India’s national motto, from the *Mundaka Upanishad*"
+        "text": "唯有真理必勝。",
+        "source": "印度國家格言，出自《蒙達迦奧義書》"
       },
       "background": {
         "gradient": {
@@ -516,52 +518,52 @@
   "media": {
     "media/taj-mahal.webp": {
       "name": "taj-mahal.webp",
-      "alt": "The Taj Mahal reflected in its long garden pool",
+      "alt": "泰姬瑪哈陵倒映在花園的長形水池中",
       "credit": "Arian Zwegers · CC BY 2.0 · Wikimedia Commons"
     },
     "media/india-gate.webp": {
       "name": "india-gate.webp",
-      "alt": "India Gate, a tall stone arch at the end of a wide avenue in New Delhi",
+      "alt": "新德里寬闊大道盡頭的高大石拱門印度門",
       "credit": "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     },
     "media/qutb-minar.webp": {
       "name": "qutb-minar.webp",
-      "alt": "The Qutb Minar, a fluted red-sandstone tower, under a blue sky",
+      "alt": "藍天下塔身帶有凹槽的紅砂岩古德卜塔",
       "credit": "Raghith · CC0 · Wikimedia Commons"
     },
     "media/taj-mahal-choice.webp": {
       "name": "taj-mahal-choice.webp",
-      "alt": "A white marble mausoleum with a great dome and four minarets, beside a river",
+      "alt": "河畔的白色大理石陵墓，有大圓頂和四座尖塔",
       "credit": "David Castor · Public domain · Wikimedia Commons"
     },
     "media/sacre-coeur.webp": {
       "name": "sacre-coeur.webp",
-      "alt": "A white basilica with domes on top of a hill, behind trees",
+      "alt": "山丘樹林後方的白色圓頂大教堂",
       "credit": "HJ Mitchell · CC BY 4.0 · Wikimedia Commons"
     },
     "media/us-capitol.webp": {
       "name": "us-capitol.webp",
-      "alt": "A white columned building with a large dome, in the morning light",
+      "alt": "晨光中有列柱和大圓頂的白色建築",
       "credit": "U.S. House of Representatives · Public domain · Wikimedia Commons"
     },
     "media/st-pauls.webp": {
       "name": "st-pauls.webp",
-      "alt": "A grey stone dome with a golden cross on top, above a ring of columns",
+      "alt": "環形列柱上的灰色石造圓頂，頂端有金色十字架",
       "credit": "Julian Herzog · CC BY 4.0 · Wikimedia Commons"
     },
     "media/thali.webp": {
       "name": "thali.webp",
-      "alt": "A round steel tray with rice, curries in small bowls and papadum",
+      "alt": "圓形鋼盤上盛著米飯、小碗咖哩和印度脆餅",
       "credit": "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     },
     "media/varanasi.webp": {
       "name": "varanasi.webp",
-      "alt": "Stone steps and moored boats along the river at Varanasi",
+      "alt": "瓦拉納西河岸的石階與停靠的船隻",
       "credit": "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     },
     "media/darjeeling-tea.webp": {
       "name": "darjeeling-tea.webp",
-      "alt": "Rows of tea bushes on a hillside in the Darjeeling hills",
+      "alt": "大吉嶺山坡上一排排的茶樹",
       "credit": "Tirthankar Gupta · CC BY 2.0 · Wikimedia Commons"
     }
   }

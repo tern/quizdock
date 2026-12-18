@@ -3,7 +3,7 @@
     {
       "file": "prague.webp",
       "commons": "File:Praha, Malá Strana a Hradčany z Alšova nábřeží - panoramio.jpg",
-      "alt": "Prague Castle and the Lesser Town above the Vltava",
+      "alt": "伏爾塔瓦河畔的布拉格城堡與小城區",
       "license": "CC BY 3.0",
       "author": "Angela Stefanoni",
       "page": "https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana_a_Hrad%C4%8Dany_z_Al%C5%A1ova_n%C3%A1b%C5%99e%C5%BE%C3%AD_-_panoramio.jpg"
@@ -11,7 +11,7 @@
     {
       "file": "prague-castle.webp",
       "commons": "File:Staroměstské náměstí - Prague, Czech Republic - May 18, 2019.jpg",
-      "alt": "The Gothic towers of the Old Town Square in Prague",
+      "alt": "布拉格舊城廣場上的哥德式尖塔",
       "license": "CC BY 4.0",
       "author": "Giorgio Galeotti",
       "page": "https://commons.wikimedia.org/wiki/File:Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD_-_Prague,_Czech_Republic_-_May_18,_2019.jpg"
@@ -19,7 +19,7 @@
     {
       "file": "ponte-vecchio.webp",
       "commons": "File:Ponte Vecchio gregmen 2016.jpg",
-      "alt": "A bridge lined with small houses over a green river",
+      "alt": "橫跨碧綠河水、兩旁蓋滿小屋的橋",
       "width": 640,
       "square": true,
       "license": "CC BY 2.0",
@@ -29,7 +29,7 @@
     {
       "file": "tower-bridge.webp",
       "commons": "File:A view of Tower Bridge on Thames river.jpg",
-      "alt": "A bridge between two tall towers linked by high walkways",
+      "alt": "兩座高塔之間設有高架步道的橋",
       "width": 640,
       "square": true,
       "license": "CC BY 2.0",
@@ -39,7 +39,7 @@
     {
       "file": "charles-bridge.webp",
       "commons": "File:Prague charles bridge morning.jpg",
-      "alt": "A stone bridge lined with statues, with a gate tower at its end",
+      "alt": "兩側有雕像、橋頭有門塔的石橋",
       "width": 640,
       "square": true,
       "license": "CC BY 3.0",
@@ -49,7 +49,7 @@
     {
       "file": "stari-most.webp",
       "commons": "File:Mostar stari most - panoramio (1).jpg",
-      "alt": "A single high stone arch over a fast river",
+      "alt": "橫跨湍急河流的高聳單拱石橋",
       "width": 640,
       "square": true,
       "license": "CC BY 3.0",
@@ -59,7 +59,7 @@
     {
       "file": "vltava.webp",
       "commons": "File:Smetana Embankment, Prague detail.jpg",
-      "alt": "Towers and domes of Prague along the river bank",
+      "alt": "布拉格河岸的高塔與圓頂",
       "license": "CC BY 2.0",
       "author": "Jim Linwood",
       "page": "https://commons.wikimedia.org/wiki/File:Smetana_Embankment,_Prague_detail.jpg"
@@ -67,7 +67,7 @@
     {
       "file": "krumlov.webp",
       "commons": "File:Schloss Český Krumlov bei Nacht.jpg",
-      "alt": "The castle tower of Český Krumlov above the old town at dusk",
+      "alt": "黃昏時分聳立於庫倫洛夫舊城上方的城堡塔樓",
       "license": "Public domain",
       "author": "Marco Almbauer",
       "page": "https://commons.wikimedia.org/wiki/File:Schloss_%C4%8Cesk%C3%BD_Krumlov_bei_Nacht.jpg"
@@ -75,7 +75,7 @@
     {
       "file": "dvorak.webp",
       "commons": "File:Dvorak.jpg",
-      "alt": "Antonín Dvořák, bearded, in a portrait photograph",
+      "alt": "留著鬍子的德弗札克肖像照",
       "license": "Public domain",
       "author": "Unknown author",
       "page": "https://commons.wikimedia.org/wiki/File:Dvorak.jpg"
