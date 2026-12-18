@@ -2,10 +2,10 @@
   "format": "quizdock/quiz",
   "version": 11,
   "quiz": {
-    "title": "Discover France",
+    "title": "探索法國",
     "slug": "discover-france",
-    "description": "Sample quiz — geography, history and culture of France.",
-    "language": "en",
+    "description": "範例測驗｜一起認識法國的地理、歷史與文化。",
+    "language": "zh-TW",
     "license": "CC-BY-4.0",
     "tags": [
       "geography",
@@ -13,7 +13,7 @@
       "culture",
       "france"
     ],
-    "revision": 10,
+    "revision": 11,
     "feedbackEnabled": true,
     "cover": null
   },
@@ -23,7 +23,7 @@
       "layout": "welcome",
       "zones": {
         "title": "{title}",
-        "text": "Quick questions about *l’Hexagone* — from the Alps to the Atlantic."
+        "text": "從阿爾卑斯山到大西洋，一起探索有「六角形國度」之稱的法國！"
       },
       "background": {
         "image": "media/eiffel-night.webp",
@@ -33,7 +33,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the capital of France?",
+      "prompt": "法國的首都是哪座城市？",
       "mediaPosition": "left",
       "config": {
         "timeLimitS": 20,
@@ -48,31 +48,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Paris has been the capital since the late 10th century."
+            "text": "巴黎自 10 世紀末起就是法國首都。"
           }
         }
       ],
       "options": [
         {
-          "text": "Lyon",
+          "text": "里昂",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Paris",
+          "text": "巴黎",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Marseille",
+          "text": "馬賽",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Bordeaux",
+          "text": "波爾多",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -81,7 +81,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "France shares a land border with Spain.",
+      "prompt": "法國與西班牙有陸地邊界。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -91,19 +91,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Pyrenees form the border between the two countries."
+            "text": "庇里牛斯山脈是兩國的天然分界。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -112,7 +112,7 @@
     },
     {
       "type": "multiple_choice",
-      "prompt": "Which of these rivers flow through France?",
+      "prompt": "哪些河流流經法國？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -122,31 +122,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Danube rises in Germany and never enters France."
+            "text": "多瑙河發源於德國，並未流經法國。"
           }
         }
       ],
       "options": [
         {
-          "text": "Loire",
+          "text": "羅亞爾河",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Danube",
+          "text": "多瑙河",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Seine",
+          "text": "塞納河",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Rhône",
+          "text": "隆河",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -155,7 +155,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "How tall is the Eiffel Tower, in metres? Closest answer wins.",
+      "prompt": "艾菲爾鐵塔高幾公尺？答案最接近的人獲勝。",
       "mediaPosition": "right",
       "config": {
         "timeLimitS": 30,
@@ -173,21 +173,21 @@
           "kind": "hint",
           "offsetS": 15,
           "data": {
-            "text": "It was the tallest structure in the world until 1930.",
+            "text": "直到 1930 年，它都是全球最高的建築結構。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "It stands at about 330 m including its antennas."
+            "text": "連同天線在內，塔高約 330 公尺。"
           }
         }
       ]
     },
     {
       "type": "image_choice",
-      "prompt": "Which of these is the Mont-Saint-Michel?",
+      "prompt": "哪張照片拍的是聖米歇爾山？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -197,35 +197,35 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The abbey stands on a tidal island between Normandy and Brittany."
+            "text": "這座修道院位於諾曼第和布列塔尼之間的潮汐島上。"
           }
         }
       ],
       "options": [
         {
           "media": "media/chambord.webp",
-          "alt": "The Château de Chambord, a Renaissance castle with many towers",
+          "alt": "擁有許多塔樓的文藝復興時期城堡香波堡",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
           "media": "media/mont-saint-michel.webp",
-          "alt": "A rocky island crowned by an abbey, surrounded by salt meadows",
+          "alt": "鹽沼草地環繞的岩島，島頂有座修道院",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
           "media": "media/pont-du-gard.webp",
-          "alt": "A three-tiered Roman aqueduct bridge over a river",
+          "alt": "跨河的三層古羅馬引水橋",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
           "media": "media/palais-des-papes.webp",
-          "alt": "The Gothic towers of the Palais des Papes in Avignon",
+          "alt": "亞維儂教皇宮的哥德式塔樓",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -234,7 +234,7 @@
     },
     {
       "type": "text_input",
-      "prompt": "Which French city is famous for its annual film festival?",
+      "prompt": "法國哪座城市以每年舉辦的影展聞名？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -244,17 +244,20 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Cannes Film Festival has been held since 1946."
+            "text": "坎城影展於 1946 年首度舉辦。"
           }
         }
       ],
       "acceptedAnswers": [
+        "坎城",
+        "康城",
+        "戛納",
         "Cannes"
       ]
     },
     {
       "type": "single_choice",
-      "prompt": "In which year did the French Revolution begin?",
+      "prompt": "法國大革命在哪一年爆發？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -265,14 +268,14 @@
           "kind": "hint",
           "offsetS": 10,
           "data": {
-            "text": "The Bastille fell on 14 July of that year.",
+            "text": "那年 7 月 14 日，巴士底監獄被攻陷。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "The storming of the Bastille took place on 14 July 1789."
+            "text": "民眾於 1789 年 7 月 14 日攻占巴士底監獄。"
           }
         }
       ],
@@ -310,8 +313,8 @@
         "columns": [
           {},
           {
-            "title": "Lavender season",
-            "text": "In Provence, the lavender fields bloom from mid-June to early August."
+            "title": "薰衣草花季",
+            "text": "普羅旺斯的薰衣草田從 6 月中旬盛開到 8 月初。"
           }
         ]
       },
@@ -336,7 +339,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Order these French cities from north to south.",
+      "prompt": "請將這些法國城市由北到南排列。",
       "config": {
         "timeLimitS": 30,
         "pointsMode": "standard",
@@ -344,28 +347,28 @@
       },
       "options": [
         {
-          "text": "Marseille",
+          "text": "馬賽",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "correctOrderIndex": 3
         },
         {
-          "text": "Lille",
+          "text": "里爾",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "correctOrderIndex": 0
         },
         {
-          "text": "Lyon",
+          "text": "里昂",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "correctOrderIndex": 2
         },
         {
-          "text": "Paris",
+          "text": "巴黎",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -375,7 +378,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Which cheese is traditionally made in the Jura mountains?",
+      "prompt": "哪種起司是侏羅山區的傳統特產？",
       "mediaPosition": "top",
       "config": {
         "timeLimitS": 20,
@@ -397,32 +400,32 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Comté is an aged cow’s-milk cheese from the Jura Massif."
+            "text": "孔泰起司是侏羅山區以牛奶製成的熟成起司。"
           }
         }
       ],
       "options": [
         {
-          "text": "Camembert",
+          "text": "卡門貝爾起司",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Roquefort",
+          "text": "洛克福藍紋起司",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Comté",
+          "text": "孔泰起司",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Brie",
+          "text": "布里起司",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -432,7 +435,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Which anthem is this?",
+      "prompt": "你聽到的是哪首歌？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -446,31 +449,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "*La Marseillaise*, written in 1792, became the national anthem in 1795."
+            "text": "《馬賽曲》寫於 1792 年，1795 年成為法國國歌。"
           }
         }
       ],
       "options": [
         {
-          "text": "La Marseillaise",
+          "text": "馬賽曲",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Le Chant des partisans",
+          "text": "游擊隊之歌",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Ode to Joy",
+          "text": "快樂頌",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "The Internationale",
+          "text": "國際歌",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -479,7 +482,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "The Tour de France has been raced every single year since 1903.",
+      "prompt": "環法自由車賽自 1903 年起每年都舉辦，從未中斷。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -489,19 +492,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "It was suspended during both World Wars."
+            "text": "兩次世界大戰期間都曾停辦。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
@@ -512,8 +515,8 @@
       "type": "slide",
       "layout": "section",
       "zones": {
-        "subtitle": "Last question",
-        "title": "No wrong answer"
+        "subtitle": "最後一題",
+        "title": "這題沒有標準答案"
       },
       "background": {
         "gradient": {
@@ -529,7 +532,7 @@
     },
     {
       "type": "poll",
-      "prompt": "Which French region would you visit first?",
+      "prompt": "你最想先到法國哪個地區旅行？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -537,25 +540,25 @@
       },
       "options": [
         {
-          "text": "Brittany",
+          "text": "布列塔尼",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Provence",
+          "text": "普羅旺斯",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Alsace",
+          "text": "亞爾薩斯",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "The Alps",
+          "text": "阿爾卑斯山區",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -566,47 +569,47 @@
   "media": {
     "media/eiffel-night.webp": {
       "name": "eiffel-night.webp",
-      "alt": "The Eiffel Tower and the Pont Alexandre III lit up at night over the Seine",
+      "alt": "塞納河畔夜間點燈的艾菲爾鐵塔與亞歷山大三世橋",
       "credit": "Getfunky Paris · CC BY 2.0 · Wikimedia Commons"
     },
     "media/paris.webp": {
       "name": "paris.webp",
-      "alt": "Paris seen from above, the Seine winding west",
+      "alt": "俯瞰巴黎與向西蜿蜒的塞納河",
       "credit": "Gerda Arendt · CC0 · Wikimedia Commons"
     },
     "media/eiffel.webp": {
       "name": "eiffel.webp",
-      "alt": "The Eiffel Tower seen from the Champ de Mars",
+      "alt": "從戰神廣場望向艾菲爾鐵塔",
       "credit": "Benh LIEU SONG · Public domain · Wikimedia Commons"
     },
     "media/chambord.webp": {
       "name": "chambord.webp",
-      "alt": "The Château de Chambord, a Renaissance castle with many towers",
+      "alt": "擁有許多塔樓的文藝復興時期城堡香波堡",
       "credit": "xiquinhosilva · CC BY 2.0 · Wikimedia Commons"
     },
     "media/mont-saint-michel.webp": {
       "name": "mont-saint-michel.webp",
-      "alt": "A rocky island crowned by an abbey, surrounded by salt meadows",
+      "alt": "鹽沼草地環繞的岩島，島頂有座修道院",
       "credit": "Diliff · Public domain · Wikimedia Commons"
     },
     "media/pont-du-gard.webp": {
       "name": "pont-du-gard.webp",
-      "alt": "A three-tiered Roman aqueduct bridge over a river",
+      "alt": "跨河的三層古羅馬引水橋",
       "credit": "Marc Ryckaert · CC BY 2.5 · Wikimedia Commons"
     },
     "media/palais-des-papes.webp": {
       "name": "palais-des-papes.webp",
-      "alt": "The Gothic towers of the Palais des Papes in Avignon",
+      "alt": "亞維儂教皇宮的哥德式塔樓",
       "credit": "Acediscovery · CC BY 4.0 · Wikimedia Commons"
     },
     "media/lavender.webp": {
       "name": "lavender.webp",
-      "alt": "Rows of lavender in bloom under a blue sky",
+      "alt": "藍天下一排排盛開的薰衣草",
       "credit": "dronepicr · CC BY 2.0 · Wikimedia Commons"
     },
     "media/comte-cellar.webp": {
       "name": "comte-cellar.webp",
-      "alt": "Wheels of Comté ageing on wooden shelves in a cellar",
+      "alt": "地窖木架上正在熟成的圓形孔泰起司",
       "credit": "Killersam · Public domain · Wikimedia Commons"
     },
     "media/marseillaise.mp3": {

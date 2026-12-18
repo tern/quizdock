@@ -2,10 +2,10 @@
   "format": "quizdock/quiz",
   "version": 11,
   "quiz": {
-    "title": "Discover Türkiye",
+    "title": "探索土耳其",
     "slug": "discover-turkiye",
-    "description": "Sample quiz — geography, history and culture of Türkiye.",
-    "language": "en",
+    "description": "範例測驗｜一起認識土耳其的地理、歷史與文化。",
+    "language": "zh-TW",
     "license": "CC-BY-4.0",
     "tags": [
       "geography",
@@ -13,7 +13,7 @@
       "culture",
       "turkiye"
     ],
-    "revision": 10,
+    "revision": 11,
     "feedbackEnabled": true,
     "cover": null
   },
@@ -23,7 +23,7 @@
       "layout": "welcome",
       "zones": {
         "title": "{title}",
-        "text": "From Istanbul to Cappadocia, a few questions about Türkiye."
+        "text": "從伊斯坦堡到卡帕多奇亞，一起探索土耳其！"
       },
       "background": {
         "image": "media/istanbul.webp",
@@ -33,7 +33,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the capital of Türkiye?",
+      "prompt": "土耳其的首都是哪座城市？",
       "mediaPosition": "behind",
       "config": {
         "timeLimitS": 20,
@@ -48,31 +48,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Ankara has been the capital since 1923. Anıtkabir, in the picture, stands in Ankara."
+            "text": "安卡拉自 1923 年起就是首都。圖中的土耳其國父紀念館就位於安卡拉。"
           }
         }
       ],
       "options": [
         {
-          "text": "Istanbul",
+          "text": "伊斯坦堡",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Ankara",
+          "text": "安卡拉",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Izmir",
+          "text": "伊茲密爾",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Bursa",
+          "text": "布爾薩",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -81,7 +81,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Istanbul lies in both Europe and Asia.",
+      "prompt": "伊斯坦堡橫跨歐洲與亞洲。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -91,19 +91,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Bosphorus splits the city between two continents."
+            "text": "博斯普魯斯海峽將這座城市分隔在兩大洲。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -112,7 +112,7 @@
     },
     {
       "type": "multiple_choice",
-      "prompt": "Which of these countries share a land border with Türkiye?",
+      "prompt": "哪些國家與土耳其有陸地邊界？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -122,31 +122,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Türkiye has eight land neighbours; Italy is not one of them."
+            "text": "土耳其有八個陸上鄰國，義大利並不在其中。"
           }
         }
       ],
       "options": [
         {
-          "text": "Greece",
+          "text": "希臘",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Italy",
+          "text": "義大利",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Georgia",
+          "text": "喬治亞",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Iran",
+          "text": "伊朗",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -155,7 +155,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "How high is Mount Ararat, in metres? The closest guess wins.",
+      "prompt": "亞拉拉特山海拔幾公尺？答案最接近的人獲勝。",
       "mediaPosition": "left",
       "config": {
         "timeLimitS": 30,
@@ -173,21 +173,21 @@
           "kind": "hint",
           "offsetS": 15,
           "data": {
-            "text": "It is Türkiye's highest peak, a little over 5,000 m.",
+            "text": "它是土耳其最高峰，海拔略高於 5,000 公尺。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "At 5,137 metres, Mount Ararat is the highest mountain in Türkiye."
+            "text": "亞拉拉特山海拔 5,137 公尺，是土耳其最高峰。"
           }
         }
       ]
     },
     {
       "type": "image_choice",
-      "prompt": "Which one is Hagia Sophia?",
+      "prompt": "哪張照片拍的是聖索菲亞大教堂？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -197,35 +197,35 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Hagia Sophia was completed in 537 and was the world’s largest domed building for nearly a thousand years."
+            "text": "聖索菲亞大教堂於西元 537 年落成，曾是全球最大的圓頂建築，歷時近千年。"
           }
         }
       ],
       "options": [
         {
           "media": "media/taj-mahal.webp",
-          "alt": "A white marble mausoleum with four minarets and a long pool in front",
+          "alt": "有四座尖塔的白色大理石陵墓，前方有長形水池",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
           "media": "media/ayasofya.webp",
-          "alt": "A great dome ringed by half-domes, trees in the garden",
+          "alt": "半圓頂圍繞著大圓頂，花園裡種有樹木",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
           "media": "media/aziz-vasil.webp",
-          "alt": "A cathedral with colourful onion domes and a statue in front",
+          "alt": "有彩色洋蔥形圓頂的大教堂，前方有雕像",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
           "media": "media/sagrada-familia.webp",
-          "alt": "A basilica front covered in stone carvings, with spired towers",
+          "alt": "外牆布滿石雕、設有尖塔的大教堂",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -234,7 +234,7 @@
     },
     {
       "type": "text_input",
-      "prompt": "What is the city once called Constantinople named today?",
+      "prompt": "昔日的君士坦丁堡如今叫什麼名字？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -245,18 +245,21 @@
           "kind": "hint",
           "offsetS": 10,
           "data": {
-            "text": "The Bosphorus runs through it.",
+            "text": "博斯普魯斯海峽穿過這座城市。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "The Ottomans took the city in 1453; the name Istanbul became official in 1930."
+            "text": "鄂圖曼帝國於 1453 年攻下這座城市，1930 年正式定名為伊斯坦堡。"
           }
         }
       ],
       "acceptedAnswers": [
+        "伊斯坦堡",
+        "伊斯坦堡市",
+        "伊斯坦布爾",
         "Istanbul",
         "İstanbul"
       ]
@@ -268,8 +271,8 @@
         "columns": [
           {},
           {
-            "title": "Cappadocia",
-            "text": "Famous for its fairy chimneys and hot-air balloons, Cappadocia lies in Central Anatolia."
+            "title": "卡帕多奇亞",
+            "text": "卡帕多奇亞位於安那托利亞中部，以仙女煙囪奇岩和熱氣球聞名。"
           }
         ]
       },
@@ -294,7 +297,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Put these cities in order from west to east.",
+      "prompt": "請將這些城市由西到東排列。",
       "config": {
         "timeLimitS": 30,
         "pointsMode": "standard",
@@ -302,28 +305,28 @@
       },
       "options": [
         {
-          "text": "Ankara",
+          "text": "安卡拉",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "correctOrderIndex": 2
         },
         {
-          "text": "Izmir",
+          "text": "伊茲密爾",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "correctOrderIndex": 0
         },
         {
-          "text": "Erzurum",
+          "text": "埃爾祖魯姆",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "correctOrderIndex": 3
         },
         {
-          "text": "Istanbul",
+          "text": "伊斯坦堡",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -333,7 +336,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Pamukkale’s white terraces are made of snow.",
+      "prompt": "棉堡的白色階地是積雪形成的。",
       "mediaPosition": "right",
       "config": {
         "timeLimitS": 15,
@@ -348,19 +351,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The white terraces are travertine, left by hot springs."
+            "text": "白色階地是溫泉水中的礦物質沉積形成的石灰華。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
@@ -369,7 +372,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Which anthem is this?",
+      "prompt": "你聽到的是哪首歌？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -383,31 +386,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Independence March, with words by Mehmet Âkif Ersoy, was adopted in 1921."
+            "text": "由穆罕默德・阿基夫・埃爾索伊作詞的《獨立進行曲》於 1921 年獲選為國歌。"
           }
         }
       ],
       "options": [
         {
-          "text": "Independence March",
+          "text": "獨立進行曲",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Tenth Anniversary March",
+          "text": "十週年進行曲",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Izmir March",
+          "text": "伊茲密爾進行曲",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Youth March",
+          "text": "青年進行曲",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -416,7 +419,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the currency of Türkiye?",
+      "prompt": "土耳其使用哪種貨幣？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "double",
@@ -433,32 +436,32 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Turkish lira (₺) is the official currency of Türkiye."
+            "text": "土耳其的法定貨幣是土耳其里拉（₺）。"
           }
         }
       ],
       "options": [
         {
-          "text": "Euro",
+          "text": "歐元",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Turkish lira",
+          "text": "土耳其里拉",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Dinar",
+          "text": "第納爾",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Drachma",
+          "text": "德拉克馬",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -470,8 +473,8 @@
       "type": "slide",
       "layout": "section",
       "zones": {
-        "subtitle": "Last question",
-        "title": "Over to you"
+        "subtitle": "最後一題",
+        "title": "換你來選！"
       },
       "background": {
         "gradient": {
@@ -487,7 +490,7 @@
     },
     {
       "type": "poll",
-      "prompt": "Where in Türkiye would you go first?",
+      "prompt": "你最想先到土耳其的哪個地方？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -495,25 +498,25 @@
       },
       "options": [
         {
-          "text": "Istanbul",
+          "text": "伊斯坦堡",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Cappadocia",
+          "text": "卡帕多奇亞",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Pamukkale",
+          "text": "棉堡",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Black Sea",
+          "text": "黑海",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -524,47 +527,47 @@
   "media": {
     "media/istanbul.webp": {
       "name": "istanbul.webp",
-      "alt": "Istanbul’s historic peninsula, its mosques and the Bosphorus",
+      "alt": "伊斯坦堡歷史半島上的清真寺與博斯普魯斯海峽",
       "credit": "Hunanuk · CC0 · Wikimedia Commons"
     },
     "media/anitkabir.webp": {
       "name": "anitkabir.webp",
-      "alt": "Anıtkabir in Ankara and the wide square before it",
+      "alt": "安卡拉的土耳其國父紀念館與前方廣場",
       "credit": "Nicoleon · CC0 · Wikimedia Commons"
     },
     "media/agri-dagi.webp": {
       "name": "agri-dagi.webp",
-      "alt": "Mount Ararat with its snowy summit, the plain stretching before it",
+      "alt": "白雪覆頂的亞拉拉特山與山前平原",
       "credit": "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     },
     "media/taj-mahal.webp": {
       "name": "taj-mahal.webp",
-      "alt": "A white marble mausoleum with four minarets and a long pool in front",
+      "alt": "有四座尖塔的白色大理石陵墓，前方有長形水池",
       "credit": "Almbauer · CC0 · Wikimedia Commons"
     },
     "media/ayasofya.webp": {
       "name": "ayasofya.webp",
-      "alt": "A great dome ringed by half-domes, trees in the garden",
+      "alt": "半圓頂圍繞著大圓頂，花園裡種有樹木",
       "credit": "Maskaravivek · CC BY 3.0 · Wikimedia Commons"
     },
     "media/aziz-vasil.webp": {
       "name": "aziz-vasil.webp",
-      "alt": "A cathedral with colourful onion domes and a statue in front",
+      "alt": "有彩色洋蔥形圓頂的大教堂，前方有雕像",
       "credit": "Diego Delso · Public domain · Wikimedia Commons"
     },
     "media/sagrada-familia.webp": {
       "name": "sagrada-familia.webp",
-      "alt": "A basilica front covered in stone carvings, with spired towers",
+      "alt": "外牆布滿石雕、設有尖塔的大教堂",
       "credit": "Julian Lupyan · CC0 · Wikimedia Commons"
     },
     "media/kapadokya.webp": {
       "name": "kapadokya.webp",
-      "alt": "Hot-air balloons over Cappadocia’s fairy chimneys",
+      "alt": "卡帕多奇亞仙女煙囪奇岩上空的熱氣球",
       "credit": "Netha Hussain · CC0 · Wikimedia Commons"
     },
     "media/pamukkale.webp": {
       "name": "pamukkale.webp",
-      "alt": "Pamukkale’s snow-white travertine terraces",
+      "alt": "棉堡雪白的石灰華階地",
       "credit": "rheins · CC BY 3.0 · Wikimedia Commons"
     },
     "media/istiklal-marsi.mp3": {

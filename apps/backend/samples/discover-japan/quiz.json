@@ -2,10 +2,10 @@
   "format": "quizdock/quiz",
   "version": 11,
   "quiz": {
-    "title": "Discover Japan",
+    "title": "探索日本",
     "slug": "discover-japan",
-    "description": "Sample quiz — geography, history and culture of Japan.",
-    "language": "en",
+    "description": "範例測驗｜一起認識日本的地理、歷史與文化。",
+    "language": "zh-TW",
     "license": "CC-BY-4.0",
     "tags": [
       "geography",
@@ -13,7 +13,7 @@
       "culture",
       "japan"
     ],
-    "revision": 8,
+    "revision": 9,
     "feedbackEnabled": true,
     "cover": null
   },
@@ -23,7 +23,7 @@
       "layout": "welcome",
       "zones": {
         "title": "{title}",
-        "text": "Quick questions about *Nippon* — from Hokkaido’s snow to Okinawa’s beaches."
+        "text": "從北海道的雪景到沖繩的沙灘，一起探索日本！"
       },
       "background": {
         "image": "media/mount-fuji.webp",
@@ -33,7 +33,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the capital of Japan?",
+      "prompt": "日本的首都是哪座城市？",
       "mediaPosition": "left",
       "config": {
         "timeLimitS": 20,
@@ -48,31 +48,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Tokyo, formerly called Edo, became the capital in 1868."
+            "text": "東京舊稱江戶，於 1868 年成為首都。"
           }
         }
       ],
       "options": [
         {
-          "text": "Osaka",
+          "text": "大阪",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Kyoto",
+          "text": "京都",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Tokyo",
+          "text": "東京",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Nagoya",
+          "text": "名古屋",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -81,7 +81,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Japan is made up of more than 6,000 islands.",
+      "prompt": "日本由超過 6,000 座島嶼組成。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -91,19 +91,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Honshu, Hokkaido, Kyushu and Shikoku are the four largest of them."
+            "text": "面積最大的四座島嶼是本州、北海道、九州和四國。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -112,7 +112,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "How high is Mount Fuji, in metres? Closest answer wins.",
+      "prompt": "富士山海拔幾公尺？答案最接近的人獲勝。",
       "config": {
         "timeLimitS": 30,
         "pointsMode": "standard",
@@ -125,21 +125,21 @@
           "kind": "hint",
           "offsetS": 15,
           "data": {
-            "text": "It is a little under 3,800 m high.",
+            "text": "高度略低於 3,800 公尺。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "Mount Fuji, an active volcano, rises to 3,776 m; it last erupted in 1707."
+            "text": "富士山是海拔 3,776 公尺的活火山，最近一次噴發是在 1707 年。"
           }
         }
       ]
     },
     {
       "type": "image_choice",
-      "prompt": "Which of these temples is Kyoto’s Golden Pavilion?",
+      "prompt": "哪張照片拍的是京都金閣寺？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -149,35 +149,35 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The upper floors of Kinkaku-ji are covered in gold leaf."
+            "text": "金閣寺舍利殿的上層覆有金箔。"
           }
         }
       ],
       "options": [
         {
           "media": "media/wat-arun.webp",
-          "alt": "A tall pointed temple tower on the bank of a wide river",
+          "alt": "寬闊河岸旁高聳的尖頂寺塔",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
           "media": "media/kinkakuji.webp",
-          "alt": "A gold-covered pavilion with dark roofs, reflected in a pond",
+          "alt": "深色屋頂的金色樓閣倒映在池塘中",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
           "media": "media/borobudur.webp",
-          "alt": "Bell-shaped stone stupas on a temple terrace at sunrise",
+          "alt": "日出時寺院平臺上的鐘形石塔",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
           "media": "media/taj-mahal.webp",
-          "alt": "A white marble mausoleum with a great dome and four minarets, beside a river",
+          "alt": "河畔的白色大理石陵墓，有大圓頂和四座尖塔",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -186,7 +186,7 @@
     },
     {
       "type": "multiple_choice",
-      "prompt": "Which of these are Japanese dishes?",
+      "prompt": "哪些是日本料理？",
       "mediaPosition": "right",
       "config": {
         "timeLimitS": 20,
@@ -201,31 +201,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Kimchi, spicy fermented cabbage, comes from Korea."
+            "text": "韓式泡菜源自朝鮮半島，是以大白菜等蔬菜發酵而成的辛辣料理。"
           }
         }
       ],
       "options": [
         {
-          "text": "Sushi",
+          "text": "壽司",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Tempura",
+          "text": "天婦羅",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Kimchi",
+          "text": "韓式泡菜",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Okonomiyaki",
+          "text": "大阪燒",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -234,7 +234,7 @@
     },
     {
       "type": "text_input",
-      "prompt": "What is Japan’s high-speed “bullet train” called?",
+      "prompt": "日本有「子彈列車」之稱的高速鐵路叫什麼？",
       "mediaPosition": "behind",
       "config": {
         "timeLimitS": 20,
@@ -250,18 +250,20 @@
           "kind": "hint",
           "offsetS": 10,
           "data": {
-            "text": "The name means “new trunk line”.",
+            "text": "名稱意指「新的鐵路幹線」。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "The first line, between Tokyo and Osaka, opened in 1964."
+            "text": "首條路線連接東京與大阪，於 1964 年通車。"
           }
         }
       ],
       "acceptedAnswers": [
+        "新幹線",
+        "日本新幹線",
         "Shinkansen"
       ]
     },
@@ -269,8 +271,8 @@
       "type": "slide",
       "layout": "titleTextMedia",
       "zones": {
-        "title": "Cherry blossom time",
-        "text": "Every spring, friends gather under the *sakura* for *hanami* — flower-viewing picnics."
+        "title": "賞櫻時節",
+        "text": "每年春天，親朋好友相約在櫻花樹下野餐賞花。"
       },
       "background": {
         "gradient": {
@@ -293,7 +295,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the longest river in Japan?",
+      "prompt": "日本最長的河川是哪一條？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -310,33 +312,33 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Shinano runs 367 km through Nagano and Niigata prefectures."
+            "text": "信濃川流經長野縣與新潟縣，全長 367 公里。"
           }
         }
       ],
       "options": [
         {
-          "text": "Tone",
+          "text": "利根川",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Ishikari",
+          "text": "石狩川",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Kiso",
+          "text": "木曾川",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Shinano",
+          "text": "信濃川",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -345,7 +347,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Order these periods of Japanese history, oldest first.",
+      "prompt": "請將這些日本歷史時期由早到晚排列。",
       "config": {
         "timeLimitS": 30,
         "pointsMode": "standard",
@@ -353,28 +355,28 @@
       },
       "options": [
         {
-          "text": "Edo",
+          "text": "江戶時代",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "correctOrderIndex": 3
         },
         {
-          "text": "Heian",
+          "text": "平安時代",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "correctOrderIndex": 1
         },
         {
-          "text": "Kamakura",
+          "text": "鎌倉時代",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "correctOrderIndex": 2
         },
         {
-          "text": "Nara",
+          "text": "奈良時代",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -384,7 +386,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Which city was Japan’s imperial capital for more than a thousand years?",
+      "prompt": "哪座城市曾是日本長達千年的皇都？",
       "mediaPosition": "top",
       "config": {
         "timeLimitS": 20,
@@ -399,31 +401,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Then called Heian-kyō, Kyoto was the emperors’ seat from 794 to 1868."
+            "text": "京都舊稱平安京，從 794 年至 1868 年是天皇的居所。"
           }
         }
       ],
       "options": [
         {
-          "text": "Kyoto",
+          "text": "京都",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Nara",
+          "text": "奈良時代",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Kamakura",
+          "text": "鎌倉時代",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Osaka",
+          "text": "大阪",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -432,7 +434,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Japanese is written with a single script.",
+      "prompt": "日文只使用一種文字書寫。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -442,19 +444,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Japanese mixes kanji with two syllabaries, hiragana and katakana."
+            "text": "日文混用漢字、平假名和片假名。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
@@ -463,7 +465,7 @@
     },
     {
       "type": "poll",
-      "prompt": "Which Japanese experience would you pick?",
+      "prompt": "到日本旅行，你最想體驗哪一項活動？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -471,25 +473,25 @@
       },
       "options": [
         {
-          "text": "Soaking in an onsen",
+          "text": "泡溫泉",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Climbing Mount Fuji",
+          "text": "攀登富士山",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Cherry-blossom picnic",
+          "text": "賞櫻野餐",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Temples of Kyoto",
+          "text": "走訪京都寺院",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -500,8 +502,8 @@
       "type": "slide",
       "layout": "quote",
       "zones": {
-        "text": "Fall seven times, stand up eight.",
-        "source": "Japanese proverb"
+        "text": "跌倒七次，爬起來八次。",
+        "source": "日本諺語"
       },
       "background": {
         "gradient": {
@@ -519,52 +521,52 @@
   "media": {
     "media/mount-fuji.webp": {
       "name": "mount-fuji.webp",
-      "alt": "Snow-capped Mount Fuji above Lake Kawaguchi",
+      "alt": "河口湖畔白雪覆頂的富士山",
       "credit": "Marion & Christoph Aistleitner · CC0 · Wikimedia Commons"
     },
     "media/tokyo.webp": {
       "name": "tokyo.webp",
-      "alt": "Tokyo’s towers at sunset, with the red Tokyo Tower in the middle",
+      "alt": "夕陽下的東京天際線，中央是紅色東京鐵塔",
       "credit": "David Kernan · CC BY 4.0 · Wikimedia Commons"
     },
     "media/wat-arun.webp": {
       "name": "wat-arun.webp",
-      "alt": "A tall pointed temple tower on the bank of a wide river",
+      "alt": "寬闊河岸旁高聳的尖頂寺塔",
       "credit": "Supanut Arunoprayote · CC BY 4.0 · Wikimedia Commons"
     },
     "media/kinkakuji.webp": {
       "name": "kinkakuji.webp",
-      "alt": "A gold-covered pavilion with dark roofs, reflected in a pond",
+      "alt": "深色屋頂的金色樓閣倒映在池塘中",
       "credit": "Jakub Hałun · CC BY 4.0 · Wikimedia Commons"
     },
     "media/borobudur.webp": {
       "name": "borobudur.webp",
-      "alt": "Bell-shaped stone stupas on a temple terrace at sunrise",
+      "alt": "日出時寺院平臺上的鐘形石塔",
       "credit": "Philip Nalangan · CC BY 4.0 · Wikimedia Commons"
     },
     "media/taj-mahal.webp": {
       "name": "taj-mahal.webp",
-      "alt": "A white marble mausoleum with a great dome and four minarets, beside a river",
+      "alt": "河畔的白色大理石陵墓，有大圓頂和四座尖塔",
       "credit": "David Castor · Public domain · Wikimedia Commons"
     },
     "media/sushi.webp": {
       "name": "sushi.webp",
-      "alt": "A wooden board of assorted sushi with tuna, salmon and egg",
+      "alt": "木板上擺著鮪魚、鮭魚和玉子燒等各式壽司",
       "credit": "Nesnad · CC BY 2.5 · Wikimedia Commons"
     },
     "media/shinkansen.webp": {
       "name": "shinkansen.webp",
-      "alt": "A long white high-speed train on a viaduct",
+      "alt": "行駛在高架橋上的白色高速列車",
       "credit": "Marek Ślusarczyk (Tupungato) · CC BY 3.0 · Wikimedia Commons"
     },
     "media/cherry-blossoms.webp": {
       "name": "cherry-blossoms.webp",
-      "alt": "A cherry tree in full bloom beside a moat and a white bridge",
+      "alt": "護城河與白橋旁盛開的櫻花樹",
       "credit": "Spiegel · CC BY 4.0 · Wikimedia Commons"
     },
     "media/kyoto.webp": {
       "name": "kyoto.webp",
-      "alt": "The red gate of Kiyomizu-dera temple in Kyoto",
+      "alt": "京都清水寺的紅色山門",
       "credit": "RomanKetchup · CC BY 2.0 · Wikimedia Commons"
     }
   }

@@ -2,10 +2,10 @@
   "format": "quizdock/quiz",
   "version": 11,
   "quiz": {
-    "title": "Discover the United Kingdom",
+    "title": "探索英國",
     "slug": "discover-united-kingdom",
-    "description": "Sample quiz — geography, history and culture of the United Kingdom.",
-    "language": "en",
+    "description": "範例測驗｜一起認識英國的地理、歷史與文化。",
+    "language": "zh-TW",
     "license": "CC-BY-4.0",
     "tags": [
       "geography",
@@ -13,7 +13,7 @@
       "culture",
       "united-kingdom"
     ],
-    "revision": 8,
+    "revision": 9,
     "feedbackEnabled": true,
     "cover": null
   },
@@ -23,7 +23,7 @@
       "layout": "welcome",
       "zones": {
         "title": "{title}",
-        "text": "Quick questions about *Britain* — from Big Ben to the Scottish Highlands."
+        "text": "從大笨鐘到蘇格蘭高地，一起探索英國！"
       },
       "background": {
         "image": "media/westminster-dusk.webp",
@@ -33,7 +33,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the capital of Scotland?",
+      "prompt": "蘇格蘭的首府是哪座城市？",
       "mediaPosition": "behind",
       "config": {
         "timeLimitS": 20,
@@ -48,31 +48,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Edinburgh, crowned by its castle, is the capital of Scotland and seat of the Scottish Parliament."
+            "text": "山頂有座城堡的愛丁堡是蘇格蘭首府，也是蘇格蘭議會所在地。"
           }
         }
       ],
       "options": [
         {
-          "text": "Glasgow",
+          "text": "格拉斯哥",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Edinburgh",
+          "text": "愛丁堡",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Aberdeen",
+          "text": "亞伯丁",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Inverness",
+          "text": "印威內斯",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -81,7 +81,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "The Giant’s Causeway is in Scotland.",
+      "prompt": "巨人堤道位於蘇格蘭。",
       "mediaPosition": "right",
       "config": {
         "timeLimitS": 10,
@@ -96,19 +96,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Its basalt columns line the coast of County Antrim, in Northern Ireland."
+            "text": "巨人堤道的玄武岩柱沿著北愛爾蘭安特里姆郡的海岸排列。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
@@ -117,7 +117,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "How tall is Ben Nevis, the highest mountain in the UK, in metres? Closest answer wins.",
+      "prompt": "英國最高峰班尼維斯山海拔幾公尺？答案最接近的人獲勝。",
       "mediaPosition": "left",
       "config": {
         "timeLimitS": 30,
@@ -134,14 +134,14 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Ben Nevis, in the Scottish Highlands, rises to 1,345 m."
+            "text": "班尼維斯山位於蘇格蘭高地，海拔 1,345 公尺。"
           }
         }
       ]
     },
     {
       "type": "image_choice",
-      "prompt": "Which of these is Stonehenge?",
+      "prompt": "哪張照片拍的是英國巨石陣？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -151,35 +151,35 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Stonehenge, on Salisbury Plain in England, was begun around 3000 BC."
+            "text": "巨石陣位於英格蘭索爾茲伯里平原，約於西元前 3000 年開始建造。"
           }
         }
       ],
       "options": [
         {
           "media": "media/carnac.webp",
-          "alt": "Rows of rough standing stones in a heath",
+          "alt": "荒原上一排排粗糙的直立石塊",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
           "media": "media/moai.webp",
-          "alt": "A row of giant stone heads on a platform",
+          "alt": "平臺上一排巨型石雕頭像",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
           "media": "media/poulnabrone.webp",
-          "alt": "A stone table tomb with a flat capstone on rocky ground",
+          "alt": "岩地上覆有平坦頂石的石桌墓",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
           "media": "media/stonehenge.webp",
-          "alt": "A circle of huge standing stones topped by lintels on a grassy plain",
+          "alt": "草原上圍成一圈、頂端架著橫石的巨型立石",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -188,7 +188,7 @@
     },
     {
       "type": "multiple_choice",
-      "prompt": "Which of these are traditional British dishes?",
+      "prompt": "哪些是英國傳統料理？",
       "mediaPosition": "top",
       "config": {
         "timeLimitS": 20,
@@ -203,31 +203,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Paella comes from Valencia, in Spain."
+            "text": "西班牙燉飯源自西班牙瓦倫西亞。"
           }
         }
       ],
       "options": [
         {
-          "text": "Fish and chips",
+          "text": "炸魚薯條",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Shepherd’s pie",
+          "text": "牧羊人派",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Paella",
+          "text": "西班牙燉飯",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Full English breakfast",
+          "text": "英式全套早餐",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -236,7 +236,7 @@
     },
     {
       "type": "text_input",
-      "prompt": "Which famous playwright was born in Stratford-upon-Avon?",
+      "prompt": "哪位著名劇作家出生於亞芳河畔的史特拉福？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -246,11 +246,14 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "William Shakespeare was born there in 1564."
+            "text": "莎士比亞於 1564 年在當地出生。"
           }
         }
       ],
       "acceptedAnswers": [
+        "莎士比亞",
+        "威廉莎士比亞",
+        "威廉・莎士比亞",
         "Shakespeare",
         "William Shakespeare"
       ]
@@ -262,8 +265,8 @@
         "columns": [
           {},
           {
-            "title": "Time for tea",
-            "text": "A *cream tea* — scones with clotted cream and jam — is a classic of Devon and Cornwall."
+            "title": "喝茶時間到了",
+            "text": "司康搭配凝脂鮮奶油和果醬，再配上一壺茶，是德文郡與康瓦爾郡的經典茶點。"
           }
         ]
       },
@@ -288,7 +291,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the longest river in the United Kingdom?",
+      "prompt": "英國最長的河川是哪一條？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -299,38 +302,38 @@
           "kind": "hint",
           "offsetS": 10,
           "data": {
-            "text": "It rises in Wales and flows into the Bristol Channel.",
+            "text": "它發源於威爾斯，注入布里斯托海峽。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "The Severn, about 350 km long, rises in Wales and flows into the Bristol Channel."
+            "text": "塞文河全長約 350 公里，發源於威爾斯，注入布里斯托海峽。"
           }
         }
       ],
       "options": [
         {
-          "text": "Thames",
+          "text": "泰晤士河",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Trent",
+          "text": "特倫特河",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Severn",
+          "text": "塞文河",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Tay",
+          "text": "泰河",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -339,7 +342,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Order these monarchs by the start of their reign, earliest first.",
+      "prompt": "請依登基時間將這些君主由早到晚排列。",
       "config": {
         "timeLimitS": 30,
         "pointsMode": "standard",
@@ -347,28 +350,28 @@
       },
       "options": [
         {
-          "text": "Queen Victoria",
+          "text": "維多利亞女王",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "correctOrderIndex": 3
         },
         {
-          "text": "William the Conqueror",
+          "text": "征服者威廉",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "correctOrderIndex": 0
         },
         {
-          "text": "Elizabeth I",
+          "text": "伊莉莎白一世",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "correctOrderIndex": 2
         },
         {
-          "text": "Henry VIII",
+          "text": "亨利八世",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -378,7 +381,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Which of these cities is the capital of Wales?",
+      "prompt": "威爾斯的首府是哪座城市？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "double",
@@ -395,32 +398,32 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Cardiff has been the capital of Wales since 1955."
+            "text": "卡地夫自 1955 年起就是威爾斯首府。"
           }
         }
       ],
       "options": [
         {
-          "text": "Cardiff",
+          "text": "卡地夫",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Swansea",
+          "text": "斯旺西",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Bristol",
+          "text": "布里斯托",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Belfast",
+          "text": "貝爾法斯特",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -430,7 +433,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "The Channel Tunnel, linking England and France, opened in 1994.",
+      "prompt": "連接英格蘭與法國的英法海底隧道於 1994 年通車。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -440,19 +443,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "It runs under the sea from Folkestone, in Kent, to Coquelles, near Calais."
+            "text": "隧道從英格蘭肯特郡的福克斯通穿越海底，抵達法國加萊附近的科凱勒。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -461,7 +464,7 @@
     },
     {
       "type": "poll",
-      "prompt": "Which British experience would you pick?",
+      "prompt": "到英國旅行，你最想體驗哪一項活動？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -469,25 +472,25 @@
       },
       "options": [
         {
-          "text": "Afternoon tea",
+          "text": "享用下午茶",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "A West End show",
+          "text": "看倫敦西區的演出",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Hiking in the Highlands",
+          "text": "到蘇格蘭高地健行",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Visiting Stonehenge",
+          "text": "參觀巨石陣",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -498,8 +501,8 @@
       "type": "slide",
       "layout": "quote",
       "zones": {
-        "text": "Keep calm and carry on.",
-        "source": "British government poster, 1939"
+        "text": "保持冷靜，繼續前進。",
+        "source": "英國政府宣傳海報，1939 年"
       },
       "background": {
         "gradient": {
@@ -517,52 +520,52 @@
   "media": {
     "media/westminster-dusk.webp": {
       "name": "westminster-dusk.webp",
-      "alt": "The Palace of Westminster and Big Ben lit up beside the Thames at dusk",
+      "alt": "黃昏時泰晤士河畔點燈的西敏宮與大笨鐘",
       "credit": "Grizzlyil · CC BY 4.0 · Wikimedia Commons"
     },
     "media/edinburgh-castle.webp": {
       "name": "edinburgh-castle.webp",
-      "alt": "Edinburgh Castle on its volcanic rock under a blue sky",
+      "alt": "藍天下坐落在火山岩上的愛丁堡城堡",
       "credit": "Jdforrester · CC BY 4.0 · Wikimedia Commons"
     },
     "media/giants-causeway.webp": {
       "name": "giants-causeway.webp",
-      "alt": "Hexagonal basalt columns on a rocky shore by the sea",
+      "alt": "岩岸上的六角形玄武岩柱",
       "credit": "Yujin · CC0 · Wikimedia Commons"
     },
     "media/ben-nevis.webp": {
       "name": "ben-nevis.webp",
-      "alt": "A broad grey mountain rising above green hills",
+      "alt": "綠色丘陵上方寬闊的灰色山峰",
       "credit": "Thincat · Public domain · Wikimedia Commons"
     },
     "media/carnac.webp": {
       "name": "carnac.webp",
-      "alt": "Rows of rough standing stones in a heath",
+      "alt": "荒原上一排排粗糙的直立石塊",
       "credit": "Andy Hay · CC BY 2.0 · Wikimedia Commons"
     },
     "media/moai.webp": {
       "name": "moai.webp",
-      "alt": "A row of giant stone heads on a platform",
+      "alt": "平臺上一排巨型石雕頭像",
       "credit": "Arian Zwegers · CC BY 2.0 · Wikimedia Commons"
     },
     "media/stonehenge.webp": {
       "name": "stonehenge.webp",
-      "alt": "A circle of huge standing stones topped by lintels on a grassy plain",
+      "alt": "草原上圍成一圈、頂端架著橫石的巨型立石",
       "credit": "garethwiscombe · CC BY 2.0 · Wikimedia Commons"
     },
     "media/poulnabrone.webp": {
       "name": "poulnabrone.webp",
-      "alt": "A stone table tomb with a flat capstone on rocky ground",
+      "alt": "岩地上覆有平坦頂石的石桌墓",
       "credit": "P. Hughes · CC BY 4.0 · Wikimedia Commons"
     },
     "media/fish-and-chips.webp": {
       "name": "fish-and-chips.webp",
-      "alt": "A piece of battered fried fish on a tray of chips",
+      "alt": "一盤薯條上放著裹粉酥炸的魚排",
       "credit": "Gvjekoslav · CC0 · Wikimedia Commons"
     },
     "media/cream-tea.webp": {
       "name": "cream-tea.webp",
-      "alt": "Scones with a pot of clotted cream and a pot of jam next to a cup of tea",
+      "alt": "茶杯旁的司康、凝脂鮮奶油與果醬",
       "credit": "Andy Li · CC0 · Wikimedia Commons"
     }
   }

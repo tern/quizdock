@@ -2,10 +2,10 @@
   "format": "quizdock/quiz",
   "version": 11,
   "quiz": {
-    "title": "Discover Russia",
+    "title": "探索俄羅斯",
     "slug": "discover-russia",
-    "description": "Sample quiz — geography, history and culture of Russia.",
-    "language": "en",
+    "description": "範例測驗｜一起認識俄羅斯的地理、歷史與文化。",
+    "language": "zh-TW",
     "license": "CC-BY-4.0",
     "tags": [
       "geography",
@@ -13,7 +13,7 @@
       "culture",
       "russia"
     ],
-    "revision": 8,
+    "revision": 9,
     "feedbackEnabled": true,
     "cover": null
   },
@@ -23,7 +23,7 @@
       "layout": "welcome",
       "zones": {
         "title": "{title}",
-        "text": "Quick questions about the world’s largest country — from the Baltic to the Pacific."
+        "text": "從波羅的海到太平洋，一起探索全球面積最大的國家！"
       },
       "background": {
         "image": "media/peterhof.webp",
@@ -33,7 +33,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the capital of Russia?",
+      "prompt": "俄羅斯的首都是哪座城市？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -43,31 +43,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Moscow, on the Moskva River, is the largest city in Russia."
+            "text": "莫斯科位於莫斯科河畔，是俄羅斯最大的城市。"
           }
         }
       ],
       "options": [
         {
-          "text": "Saint Petersburg",
+          "text": "聖彼得堡",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Moscow",
+          "text": "莫斯科",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Novosibirsk",
+          "text": "新西伯利亞",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Kazan",
+          "text": "喀山",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -76,7 +76,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Russia is the largest country in the world by area.",
+      "prompt": "俄羅斯是全球面積最大的國家。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -86,19 +86,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "It covers about 17 million km², spanning Eastern Europe and northern Asia."
+            "text": "俄羅斯面積約 1,700 萬平方公里，橫跨東歐與北亞。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -107,7 +107,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "In which year did Peter the Great found Saint Petersburg? Closest answer wins.",
+      "prompt": "彼得大帝在哪一年建立聖彼得堡？答案最接近的人獲勝。",
       "mediaPosition": "right",
       "config": {
         "timeLimitS": 30,
@@ -124,14 +124,14 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Peter the Great founded the city on the Neva in 1703."
+            "text": "彼得大帝於 1703 年在涅瓦河畔建城。"
           }
         }
       ]
     },
     {
       "type": "image_choice",
-      "prompt": "Which of these is Saint Basil’s Cathedral?",
+      "prompt": "哪張照片拍的是聖瓦西里大教堂？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -141,35 +141,35 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Saint Basil’s, on Moscow’s Red Square, was built between 1555 and 1561."
+            "text": "聖瓦西里大教堂位於莫斯科紅場，建於 1555 至 1561 年間。"
           }
         }
       ],
       "options": [
         {
           "media": "media/sagrada-familia.webp",
-          "alt": "A façade covered in carved stone, below tall pierced spires",
+          "alt": "高聳鏤空尖塔下布滿石雕的建築正面",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
           "media": "media/cologne-cathedral.webp",
-          "alt": "A dark Gothic spire soaring above a stone nave",
+          "alt": "石造中殿上方高聳的深色哥德式尖塔",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
           "media": "media/saint-basils.webp",
-          "alt": "A church crowned with colourful onion domes, lit at night",
+          "alt": "夜間點燈、頂端有彩色洋蔥形圓頂的教堂",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
           "media": "media/milan-cathedral.webp",
-          "alt": "A white marble Gothic façade bristling with pinnacles",
+          "alt": "尖塔林立的白色大理石哥德式建築正面",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -178,7 +178,7 @@
     },
     {
       "type": "multiple_choice",
-      "prompt": "Which of these writers were Russian?",
+      "prompt": "哪些是俄羅斯作家？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -188,31 +188,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Charles Dickens was English; Pushkin is often called the founder of modern Russian literature."
+            "text": "狄更斯是英格蘭人，普希金則常被譽為俄羅斯現代文學之父。"
           }
         }
       ],
       "options": [
         {
-          "text": "Leo Tolstoy",
+          "text": "托爾斯泰",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Fyodor Dostoevsky",
+          "text": "杜斯妥也夫斯基",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Charles Dickens",
+          "text": "狄更斯",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Alexander Pushkin",
+          "text": "普希金",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -221,7 +221,7 @@
     },
     {
       "type": "text_input",
-      "prompt": "What is the name of the world’s deepest lake, in Siberia?",
+      "prompt": "位於西伯利亞、全球最深的湖泊叫什麼名字？",
       "mediaPosition": "behind",
       "config": {
         "timeLimitS": 20,
@@ -236,11 +236,13 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Lake Baikal is also the world’s oldest lake, more than 20 million years old."
+            "text": "貝加爾湖已有超過 2,000 萬年的歷史，也是全球最古老的湖泊。"
           }
         }
       ],
       "acceptedAnswers": [
+        "貝加爾湖",
+        "貝加爾",
         "Baikal",
         "Lake Baikal"
       ]
@@ -252,8 +254,8 @@
         "columns": [
           {},
           {
-            "title": "Matryoshka",
-            "text": "Matryoshka dolls nest one inside another — the first set was made in the 1890s."
+            "title": "俄羅斯娃娃",
+            "text": "俄羅斯娃娃可以一層層套在一起，第一組製作於 1890 年代。"
           }
         ]
       },
@@ -278,7 +280,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Into which sea does the Volga, Europe’s longest river, flow?",
+      "prompt": "歐洲最長的河流伏爾加河注入哪一片海？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -295,33 +297,33 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Volga runs about 3,500 km before reaching the Caspian Sea."
+            "text": "伏爾加河流經約 3,500 公里後注入裏海。"
           }
         }
       ],
       "options": [
         {
-          "text": "Black Sea",
+          "text": "黑海",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Baltic Sea",
+          "text": "波羅的海",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "White Sea",
+          "text": "白海",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Caspian Sea",
+          "text": "裏海",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -330,7 +332,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Order these Russian cities from west to east.",
+      "prompt": "請將這些俄羅斯城市由西到東排列。",
       "config": {
         "timeLimitS": 30,
         "pointsMode": "standard",
@@ -338,28 +340,28 @@
       },
       "options": [
         {
-          "text": "Novosibirsk",
+          "text": "新西伯利亞",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "correctOrderIndex": 2
         },
         {
-          "text": "Saint Petersburg",
+          "text": "聖彼得堡",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "correctOrderIndex": 0
         },
         {
-          "text": "Vladivostok",
+          "text": "海參崴",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "correctOrderIndex": 3
         },
         {
-          "text": "Moscow",
+          "text": "莫斯科",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -369,7 +371,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Which composer wrote the ballet Swan Lake?",
+      "prompt": "哪位作曲家寫了芭蕾舞劇《天鵝湖》的音樂？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "double",
@@ -380,38 +382,38 @@
           "kind": "hint",
           "offsetS": 10,
           "data": {
-            "text": "He also wrote *The Nutcracker*.",
+            "text": "《胡桃鉗》也是他的作品。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "Tchaikovsky’s Swan Lake premiered at the Bolshoi Theatre in Moscow in 1877."
+            "text": "柴可夫斯基的《天鵝湖》於 1877 年在莫斯科大劇院首演。"
           }
         }
       ],
       "options": [
         {
-          "text": "Tchaikovsky",
+          "text": "柴可夫斯基",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Rachmaninoff",
+          "text": "拉赫曼尼諾夫",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Stravinsky",
+          "text": "史特拉汶斯基",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Prokofiev",
+          "text": "普羅高菲夫",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -420,7 +422,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Siberia lies west of the Ural Mountains.",
+      "prompt": "西伯利亞位於烏拉山脈以西。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -430,19 +432,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Urals divide European Russia from Siberia, which lies to the east."
+            "text": "烏拉山脈分隔俄羅斯的歐洲部分與位於東側的西伯利亞。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
@@ -451,7 +453,7 @@
     },
     {
       "type": "poll",
-      "prompt": "Which Russian experience would you pick?",
+      "prompt": "到俄羅斯旅行，你最想體驗哪一項活動？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -459,25 +461,25 @@
       },
       "options": [
         {
-          "text": "The Trans-Siberian Railway",
+          "text": "搭乘西伯利亞鐵路",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "A ballet in Saint Petersburg",
+          "text": "在聖彼得堡欣賞芭蕾舞",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Lake Baikal",
+          "text": "遊貝加爾湖",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "The volcanoes of Kamchatka",
+          "text": "探索堪察加火山",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -490,12 +492,12 @@
       "zones": {
         "columns": [
           {
-            "title": "Lake Baikal",
-            "text": "The deepest lake on Earth, more than 1,600 m deep — and the oldest."
+            "title": "遊貝加爾湖",
+            "text": "深度超過 1,600 公尺，是全球最深也最古老的湖泊。"
           },
           {
-            "title": "Trans-Siberian Railway",
-            "text": "About 9,300 km from Moscow to Vladivostok, the longest railway line in the world."
+            "title": "西伯利亞鐵路",
+            "text": "從莫斯科到海參崴全長約 9,300 公里，是全球最長的鐵路線。"
           }
         ]
       },
@@ -515,42 +517,42 @@
   "media": {
     "media/peterhof.webp": {
       "name": "peterhof.webp",
-      "alt": "The Grand Cascade of Peterhof, golden statues and fountains before a palace",
+      "alt": "彼得霍夫宮前的大瀑布、金色雕像與噴泉",
       "credit": "Vasilii Martynov · CC0 · Wikimedia Commons"
     },
     "media/saint-petersburg.webp": {
       "name": "saint-petersburg.webp",
-      "alt": "The spire of the Peter and Paul Fortress across the Neva at sunset",
+      "alt": "夕陽下隔著涅瓦河遠望彼得保羅要塞的尖塔",
       "credit": "l0da_ralta · CC BY 2.0 · Wikimedia Commons"
     },
     "media/sagrada-familia.webp": {
       "name": "sagrada-familia.webp",
-      "alt": "A façade covered in carved stone, below tall pierced spires",
+      "alt": "高聳鏤空尖塔下布滿石雕的建築正面",
       "credit": "Julian Lupyan · CC0 · Wikimedia Commons"
     },
     "media/cologne-cathedral.webp": {
       "name": "cologne-cathedral.webp",
-      "alt": "A dark Gothic spire soaring above a stone nave",
+      "alt": "石造中殿上方高聳的深色哥德式尖塔",
       "credit": "Acediscovery · CC BY 4.0 · Wikimedia Commons"
     },
     "media/saint-basils.webp": {
       "name": "saint-basils.webp",
-      "alt": "A church crowned with colourful onion domes, lit at night",
+      "alt": "夜間點燈、頂端有彩色洋蔥形圓頂的教堂",
       "credit": "Diego Delso · Public domain · Wikimedia Commons"
     },
     "media/milan-cathedral.webp": {
       "name": "milan-cathedral.webp",
-      "alt": "A white marble Gothic façade bristling with pinnacles",
+      "alt": "尖塔林立的白色大理石哥德式建築正面",
       "credit": "l0da_ralta · CC BY 2.0 · Wikimedia Commons"
     },
     "media/baikal.webp": {
       "name": "baikal.webp",
-      "alt": "A rocky cape on Olkhon Island above the clear blue water of Lake Baikal",
+      "alt": "奧爾洪島的岩岬與清澈湛藍的貝加爾湖",
       "credit": "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     },
     "media/matryoshka.webp": {
       "name": "matryoshka.webp",
-      "alt": "Rows of painted matryoshka dolls with red headscarves",
+      "alt": "一排排繫著紅頭巾的彩繪俄羅斯娃娃",
       "credit": "Marcos Leal · CC BY 2.0 · Wikimedia Commons"
     }
   }

@@ -2,10 +2,10 @@
   "format": "quizdock/quiz",
   "version": 11,
   "quiz": {
-    "title": "Discover Spain",
+    "title": "探索西班牙",
     "slug": "discover-spain",
-    "description": "Sample quiz — geography, history and culture of Spain.",
-    "language": "en",
+    "description": "範例測驗｜一起認識西班牙的地理、歷史與文化。",
+    "language": "zh-TW",
     "license": "CC-BY-4.0",
     "tags": [
       "geography",
@@ -13,7 +13,7 @@
       "culture",
       "spain"
     ],
-    "revision": 8,
+    "revision": 9,
     "feedbackEnabled": true,
     "cover": null
   },
@@ -23,7 +23,7 @@
       "layout": "welcome",
       "zones": {
         "title": "{title}",
-        "text": "Quick questions about *España* — from the Pyrenees to the Canary Islands."
+        "text": "從庇里牛斯山到加那利群島，一起探索西班牙！"
       },
       "background": {
         "image": "media/seville.webp",
@@ -33,7 +33,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the capital of Spain?",
+      "prompt": "西班牙的首都是哪座城市？",
       "mediaPosition": "behind",
       "config": {
         "timeLimitS": 20,
@@ -48,31 +48,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Madrid, in the centre of the Iberian Peninsula, is the largest city in Spain."
+            "text": "馬德里位於伊比利半島中部，是西班牙最大的城市。"
           }
         }
       ],
       "options": [
         {
-          "text": "Barcelona",
+          "text": "巴塞隆納",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Madrid",
+          "text": "馬德里",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Seville",
+          "text": "塞維亞",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Valencia",
+          "text": "瓦倫西亞",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -81,7 +81,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "The Canary Islands lie in the Mediterranean Sea.",
+      "prompt": "加那利群島位於地中海。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -91,19 +91,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Canary Islands lie in the Atlantic Ocean, off the northwest coast of Africa."
+            "text": "加那利群島位於非洲西北岸外的大西洋上。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
@@ -112,7 +112,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "How tall is Mount Teide, the highest mountain in Spain, in metres? Closest answer wins.",
+      "prompt": "西班牙最高峰泰德峰海拔幾公尺？答案最接近的人獲勝。",
       "mediaPosition": "right",
       "config": {
         "timeLimitS": 30,
@@ -129,14 +129,14 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Teide, a volcano on Tenerife, rises to 3,715 m."
+            "text": "泰德峰是特內里費島上的火山，海拔 3,715 公尺。"
           }
         }
       ]
     },
     {
       "type": "image_choice",
-      "prompt": "Which of these is the Sagrada Família?",
+      "prompt": "哪張照片拍的是聖家堂？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -146,35 +146,35 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Gaudí’s basilica in Barcelona has been under construction since 1882."
+            "text": "高第設計的這座教堂位於巴塞隆納，自 1882 年開始興建。"
           }
         }
       ],
       "options": [
         {
           "media": "media/milan-cathedral.webp",
-          "alt": "A white marble Gothic façade with many spires",
+          "alt": "尖塔林立的白色大理石哥德式建築正面",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
           "media": "media/sagrada-familia.webp",
-          "alt": "A basilica with tall spires rising above a city by the sea",
+          "alt": "高聳尖塔矗立於海濱城市中的大教堂",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
           "media": "media/st-basils.webp",
-          "alt": "A church with colourful onion domes",
+          "alt": "有彩色洋蔥形圓頂的教堂",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
           "media": "media/cologne-cathedral.webp",
-          "alt": "A dark Gothic cathedral tower seen from below",
+          "alt": "從下方仰望深色的哥德式教堂高塔",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -183,7 +183,7 @@
     },
     {
       "type": "multiple_choice",
-      "prompt": "Which of these are traditional Spanish dishes?",
+      "prompt": "哪些是西班牙傳統料理？",
       "mediaPosition": "left",
       "config": {
         "timeLimitS": 20,
@@ -198,31 +198,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Goulash is a stew from Hungary."
+            "text": "匈牙利燉肉源自匈牙利。"
           }
         }
       ],
       "options": [
         {
-          "text": "Paella",
+          "text": "西班牙燉飯",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Gazpacho",
+          "text": "西班牙冷湯",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Goulash",
+          "text": "匈牙利燉肉",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Tortilla de patatas",
+          "text": "西班牙馬鈴薯烘蛋",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -231,7 +231,7 @@
     },
     {
       "type": "text_input",
-      "prompt": "Which Spanish painter, born in Málaga, co-founded Cubism?",
+      "prompt": "哪位生於馬拉加的西班牙畫家是立體派的共同創始人？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -242,18 +242,21 @@
           "kind": "hint",
           "offsetS": 10,
           "data": {
-            "text": "He painted *Guernica* in 1937.",
+            "text": "他於 1937 年畫了《格爾尼卡》。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "Pablo Picasso was born in Málaga in 1881 and co-founded Cubism with Georges Braque."
+            "text": "畢卡索於 1881 年生於馬拉加，與布拉克共同開創立體派。"
           }
         }
       ],
       "acceptedAnswers": [
+        "畢卡索",
+        "巴勃羅畢卡索",
+        "畢加索",
         "Picasso",
         "Pablo Picasso"
       ]
@@ -262,8 +265,8 @@
       "type": "slide",
       "layout": "titleTextMedia",
       "zones": {
-        "title": "Flamenco",
-        "text": "Born in Andalusia, flamenco joined UNESCO’s list of intangible heritage in 2010."
+        "title": "佛朗明哥",
+        "text": "佛朗明哥起源於安達魯西亞，2010 年列入聯合國教科文組織非物質文化遺產名錄。"
       },
       "background": {
         "gradient": {
@@ -286,7 +289,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Which palace and fortress overlooks the city of Granada?",
+      "prompt": "哪座兼具宮殿與要塞功能的建築俯瞰格拉納達市區？",
       "mediaPosition": "top",
       "config": {
         "timeLimitS": 20,
@@ -301,31 +304,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Alhambra was built mainly by the Nasrid dynasty in the 13th and 14th centuries."
+            "text": "阿爾罕布拉宮主要由納斯里德王朝於 13、14 世紀興建。"
           }
         }
       ],
       "options": [
         {
-          "text": "El Escorial",
+          "text": "埃斯科里亞爾修道院",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Royal Palace of Madrid",
+          "text": "馬德里王宮",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Alhambra",
+          "text": "阿爾罕布拉宮",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Alcázar of Segovia",
+          "text": "塞哥維亞城堡",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -334,7 +337,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Order these Spanish cities from north to south.",
+      "prompt": "請將這些西班牙城市由北到南排列。",
       "config": {
         "timeLimitS": 30,
         "pointsMode": "standard",
@@ -342,28 +345,28 @@
       },
       "options": [
         {
-          "text": "Seville",
+          "text": "塞維亞",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "correctOrderIndex": 3
         },
         {
-          "text": "Bilbao",
+          "text": "畢爾包",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "correctOrderIndex": 0
         },
         {
-          "text": "Valencia",
+          "text": "瓦倫西亞",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "correctOrderIndex": 2
         },
         {
-          "text": "Madrid",
+          "text": "馬德里",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -373,7 +376,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Which Spanish city hosted the 1992 Summer Olympics?",
+      "prompt": "西班牙哪座城市主辦了 1992 年夏季奧運？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "double",
@@ -390,33 +393,33 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Barcelona hosted the Games in 1992, the same year Seville held a World’s Fair."
+            "text": "1992 年，巴塞隆納舉辦奧運，塞維亞則舉辦世界博覽會。"
           }
         }
       ],
       "options": [
         {
-          "text": "Seville",
+          "text": "塞維亞",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Madrid",
+          "text": "馬德里",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Valencia",
+          "text": "瓦倫西亞",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Barcelona",
+          "text": "巴塞隆納",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -425,7 +428,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Don Quixote was written by Miguel de Cervantes.",
+      "prompt": "《唐吉訶德》的作者是塞萬提斯。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -435,19 +438,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The first part of the novel was published in 1605."
+            "text": "這部小說的第一部於 1605 年出版。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -456,7 +459,7 @@
     },
     {
       "type": "poll",
-      "prompt": "Which Spanish experience would you pick?",
+      "prompt": "到西班牙旅行，你最想體驗哪一項活動？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -464,25 +467,25 @@
       },
       "options": [
         {
-          "text": "A tapas tour",
+          "text": "品嚐西班牙小點",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "A flamenco show",
+          "text": "欣賞佛朗明哥表演",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "A beach on the Costa Brava",
+          "text": "漫步布拉瓦海岸的沙灘",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Visiting the Alhambra",
+          "text": "參觀阿爾罕布拉宮",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -493,8 +496,8 @@
       "type": "slide",
       "layout": "quote",
       "zones": {
-        "text": "Traveller, there is no road; the road is made by walking.",
-        "source": "Antonio Machado, *Campos de Castilla*, 1912"
+        "text": "旅人啊，眼前並沒有路，路是一步步走出來的。",
+        "source": "安東尼奧・馬查多《卡斯提亞的田野》，1912 年"
       },
       "background": {
         "gradient": {
@@ -512,52 +515,52 @@
   "media": {
     "media/seville.webp": {
       "name": "seville.webp",
-      "alt": "The arcades and towers of the Plaza de España in Seville, by a canal",
+      "alt": "塞維亞西班牙廣場運河旁的拱廊與高塔",
       "credit": "Wzwz at German Wikipedia · Public domain · Wikimedia Commons"
     },
     "media/madrid.webp": {
       "name": "madrid.webp",
-      "alt": "The Gran Vía avenue in Madrid lined with grand buildings",
+      "alt": "馬德里格蘭大道兩側的宏偉建築",
       "credit": "Felipe Gabaldón · CC BY 2.0 · Wikimedia Commons"
     },
     "media/teide.webp": {
       "name": "teide.webp",
-      "alt": "A snow-capped volcano above a landscape of dark lava",
+      "alt": "深色熔岩地貌上方白雪覆頂的火山",
       "credit": "oatsy40 · CC BY 2.0 · Wikimedia Commons"
     },
     "media/milan-cathedral.webp": {
       "name": "milan-cathedral.webp",
-      "alt": "A white marble Gothic façade with many spires",
+      "alt": "尖塔林立的白色大理石哥德式建築正面",
       "credit": "2alessio8 · CC BY 3.0 · Wikimedia Commons"
     },
     "media/sagrada-familia.webp": {
       "name": "sagrada-familia.webp",
-      "alt": "A basilica with tall spires rising above a city by the sea",
+      "alt": "高聳尖塔矗立於海濱城市中的大教堂",
       "credit": "Julian Lupyan · CC0 · Wikimedia Commons"
     },
     "media/st-basils.webp": {
       "name": "st-basils.webp",
-      "alt": "A church with colourful onion domes",
+      "alt": "有彩色洋蔥形圓頂的教堂",
       "credit": "Vyacheslav Argenberg · CC BY 4.0 · Wikimedia Commons"
     },
     "media/cologne-cathedral.webp": {
       "name": "cologne-cathedral.webp",
-      "alt": "A dark Gothic cathedral tower seen from below",
+      "alt": "從下方仰望深色的哥德式教堂高塔",
       "credit": "Acediscovery · CC BY 4.0 · Wikimedia Commons"
     },
     "media/paella.webp": {
       "name": "paella.webp",
-      "alt": "A pan of yellow rice with mussels, peppers and peas",
+      "alt": "一鍋加了淡菜、甜椒和豌豆的金黃燉飯",
       "credit": "Wilfredor · CC0 · Wikimedia Commons"
     },
     "media/flamenco.webp": {
       "name": "flamenco.webp",
-      "alt": "A painting of two flamenco dancers in ruffled dresses on a café stage",
+      "alt": "畫中兩名身穿荷葉邊舞裙的佛朗明哥舞者在咖啡館舞臺上演出",
       "credit": "Joaquín Sorolla · Public domain · Wikimedia Commons"
     },
     "media/alhambra.webp": {
       "name": "alhambra.webp",
-      "alt": "The Alhambra’s walls and towers on a wooded hill above Granada",
+      "alt": "格拉納達山林間的阿爾罕布拉宮城牆與塔樓",
       "credit": "Jebulon · CC0 · Wikimedia Commons"
     }
   }

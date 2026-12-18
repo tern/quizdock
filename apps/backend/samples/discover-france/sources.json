@@ -3,7 +3,7 @@
     {
       "file": "eiffel-night.webp",
       "commons": "File:Eiffel Tower and Pont Alexandre III at night.jpg",
-      "alt": "The Eiffel Tower and the Pont Alexandre III lit up at night over the Seine",
+      "alt": "塞納河畔夜間點燈的艾菲爾鐵塔與亞歷山大三世橋",
       "license": "CC BY 2.0",
       "author": "Getfunky Paris",
       "page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg"
@@ -11,7 +11,7 @@
     {
       "file": "paris.webp",
       "commons": "File:Le Tout-Paris, view to Seine and west.jpg",
-      "alt": "Paris seen from above, the Seine winding west",
+      "alt": "俯瞰巴黎與向西蜿蜒的塞納河",
       "license": "CC0",
       "author": "Gerda Arendt",
       "page": "https://commons.wikimedia.org/wiki/File:Le_Tout-Paris,_view_to_Seine_and_west.jpg"
@@ -19,7 +19,7 @@
     {
       "file": "eiffel.webp",
       "commons": "File:Tour Eiffel Wikimedia Commons.jpg",
-      "alt": "The Eiffel Tower seen from the Champ de Mars",
+      "alt": "從戰神廣場望向艾菲爾鐵塔",
       "license": "Public domain",
       "author": "Benh LIEU SONG",
       "page": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons.jpg"
@@ -27,7 +27,7 @@
     {
       "file": "chambord.webp",
       "commons": "File:Château de Chambord (2019).jpg",
-      "alt": "The Château de Chambord, a Renaissance castle with many towers",
+      "alt": "擁有許多塔樓的文藝復興時期城堡香波堡",
       "width": 640,
       "square": true,
       "license": "CC BY 2.0",
@@ -37,7 +37,7 @@
     {
       "file": "mont-saint-michel.webp",
       "commons": "File:Mont St Michel 3, Brittany, France - July 2011.jpg",
-      "alt": "A rocky island crowned by an abbey, surrounded by salt meadows",
+      "alt": "鹽沼草地環繞的岩島，島頂有座修道院",
       "width": 640,
       "square": true,
       "license": "Public domain",
@@ -47,7 +47,7 @@
     {
       "file": "pont-du-gard.webp",
       "commons": "File:Pont du Gard 004.jpg",
-      "alt": "A three-tiered Roman aqueduct bridge over a river",
+      "alt": "跨河的三層古羅馬引水橋",
       "width": 640,
       "square": true,
       "license": "CC BY 2.5",
@@ -57,7 +57,7 @@
     {
       "file": "palais-des-papes.webp",
       "commons": "File:Palais-des-Papes-Avignon-June-2012.jpg",
-      "alt": "The Gothic towers of the Palais des Papes in Avignon",
+      "alt": "亞維儂教皇宮的哥德式塔樓",
       "width": 640,
       "square": true,
       "license": "CC BY 4.0",
@@ -67,7 +67,7 @@
     {
       "file": "lavender.webp",
       "commons": "File:Lavender field in Provence, France (51695613559).jpg",
-      "alt": "Rows of lavender in bloom under a blue sky",
+      "alt": "藍天下一排排盛開的薰衣草",
       "license": "CC BY 2.0",
       "author": "dronepicr",
       "page": "https://commons.wikimedia.org/wiki/File:Lavender_field_in_Provence,_France_(51695613559).jpg"
@@ -75,7 +75,7 @@
     {
       "file": "comte-cellar.webp",
       "commons": "File:Cave comté.jpg",
-      "alt": "Wheels of Comté ageing on wooden shelves in a cellar",
+      "alt": "地窖木架上正在熟成的圓形孔泰起司",
       "license": "Public domain",
       "author": "Killersam",
       "page": "https://commons.wikimedia.org/wiki/File:Cave_comt%C3%A9.jpg"

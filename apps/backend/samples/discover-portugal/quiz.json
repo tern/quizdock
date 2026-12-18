@@ -2,10 +2,10 @@
   "format": "quizdock/quiz",
   "version": 11,
   "quiz": {
-    "title": "Discover Portugal",
+    "title": "探索葡萄牙",
     "slug": "discover-portugal",
-    "description": "Sample quiz — geography, history and culture of Portugal.",
-    "language": "en",
+    "description": "範例測驗｜一起認識葡萄牙的地理、歷史與文化。",
+    "language": "zh-TW",
     "license": "CC-BY-4.0",
     "tags": [
       "geography",
@@ -13,7 +13,7 @@
       "culture",
       "portugal"
     ],
-    "revision": 1,
+    "revision": 2,
     "feedbackEnabled": true,
     "cover": null
   },
@@ -23,7 +23,7 @@
       "layout": "welcome",
       "zones": {
         "title": "{title}",
-        "text": "Quick questions about *Portugal* — from Lisbon’s hills to the Atlantic islands."
+        "text": "從里斯本的山丘到大西洋群島，一起探索葡萄牙！"
       },
       "background": {
         "image": "media/lisbon.webp",
@@ -33,7 +33,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the capital of Portugal?",
+      "prompt": "葡萄牙的首都是哪座城市？",
       "mediaPosition": "right",
       "config": {
         "timeLimitS": 20,
@@ -48,31 +48,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Lisbon, on the Tagus estuary, is also Portugal’s largest city."
+            "text": "里斯本位於塔霍河口，也是葡萄牙最大的城市。"
           }
         }
       ],
       "options": [
         {
-          "text": "Lisbon",
+          "text": "里斯本",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "Porto",
+          "text": "波多",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "Coimbra",
+          "text": "科英布拉",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Madrid",
+          "text": "馬德里",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -81,7 +81,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Portugal shares a land border with only one country.",
+      "prompt": "葡萄牙只與一個國家有陸地邊界。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -91,19 +91,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Its only neighbour by land is Spain."
+            "text": "葡萄牙唯一的陸上鄰國是西班牙。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -112,7 +112,7 @@
     },
     {
       "type": "numeric",
-      "prompt": "In which year did Vasco da Gama first reach India by sea?",
+      "prompt": "達伽馬在哪一年首度循海路抵達印度？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -124,14 +124,14 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "He sailed around Africa and reached Calicut, in India, in 1498."
+            "text": "他繞過非洲，於 1498 年抵達印度的卡利卡特。"
           }
         }
       ]
     },
     {
       "type": "image_choice",
-      "prompt": "Which of these is the Belém Tower in Lisbon?",
+      "prompt": "哪張照片拍的是里斯本的貝倫塔？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -141,35 +141,35 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Belém Tower, finished around 1519, guarded the mouth of the Tagus."
+            "text": "貝倫塔約於 1519 年完工，負責守衛塔霍河口。"
           }
         }
       ],
       "options": [
         {
           "media": "media/torre-del-oro.webp",
-          "alt": "A twelve-sided golden tower beside a river",
+          "alt": "河畔的十二邊形金色高塔",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
           "media": "media/castel-santangelo.webp",
-          "alt": "A round fortress with a bridge lined with statues",
+          "alt": "圓形堡壘前有座兩側排列雕像的橋",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
           "media": "media/white-tower.webp",
-          "alt": "A square white keep with four corner turrets",
+          "alt": "四角設有小塔的白色方形主堡",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
           "media": "media/belem.webp",
-          "alt": "An ornate stone tower with lookout turrets, at the water’s edge",
+          "alt": "水邊裝飾華麗、設有瞭望塔的石塔",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -178,7 +178,7 @@
     },
     {
       "type": "multiple_choice",
-      "prompt": "Which of these islands belong to Portugal?",
+      "prompt": "哪些島嶼屬於葡萄牙？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -188,31 +188,31 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Canary Islands are Spanish; Cape Verde has been independent since 1975."
+            "text": "加那利群島屬於西班牙，維德角於 1975 年獨立。"
           }
         }
       ],
       "options": [
         {
-          "text": "Madeira",
+          "text": "馬德拉群島",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "The Canary Islands",
+          "text": "加那利群島",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "The Azores",
+          "text": "亞速群島",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": true
         },
         {
-          "text": "Cape Verde",
+          "text": "維德角",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -221,7 +221,7 @@
     },
     {
       "type": "text_input",
-      "prompt": "Which river flows through Porto?",
+      "prompt": "哪條河流經波多？",
       "mediaPosition": "behind",
       "config": {
         "timeLimitS": 20,
@@ -236,11 +236,14 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "The Douro rises in Spain and meets the Atlantic at Porto."
+            "text": "杜羅河發源於西班牙，在波多注入大西洋。"
           }
         }
       ],
       "acceptedAnswers": [
+        "杜羅河",
+        "杜羅",
+        "斗羅河",
         "Douro",
         "Duero"
       ]
@@ -252,8 +255,8 @@
         "columns": [
           {},
           {
-            "title": "Pastéis de nata",
-            "text": "Custard tarts in crisp pastry, first baked by the monks of the Jerónimos Monastery in Belém."
+            "title": "葡式蛋塔",
+            "text": "酥脆塔皮包著滑嫩蛋奶餡，最早由貝倫區熱羅尼莫斯修道院的修士烘製。"
           }
         ]
       },
@@ -278,7 +281,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "What is the name of Portugal’s traditional song of longing?",
+      "prompt": "葡萄牙傳唱思念之情的傳統歌謠叫什麼？",
       "config": {
         "timeLimitS": 20,
         "pointsMode": "standard",
@@ -289,38 +292,38 @@
           "kind": "hint",
           "offsetS": 10,
           "data": {
-            "text": "Its name comes from the Latin for “fate”.",
+            "text": "名稱源自拉丁文的「命運」。",
             "penaltyPct": 25
           }
         },
         {
           "kind": "explanation",
           "data": {
-            "text": "Fado was added to UNESCO’s list of intangible heritage in 2011."
+            "text": "法朵於 2011 年列入聯合國教科文組織非物質文化遺產名錄。"
           }
         }
       ],
       "options": [
         {
-          "text": "Flamenco",
+          "text": "佛朗明哥",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Fado",
+          "text": "法朵",
           "color": "red",
           "shape": "triangle",
           "isCorrect": true
         },
         {
-          "text": "Tango",
+          "text": "探戈",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "Morna",
+          "text": "莫爾納",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -329,7 +332,7 @@
     },
     {
       "type": "ordering",
-      "prompt": "Order these Portuguese cities from north to south.",
+      "prompt": "請將這些葡萄牙城市由北到南排列。",
       "config": {
         "timeLimitS": 30,
         "pointsMode": "standard",
@@ -337,28 +340,28 @@
       },
       "options": [
         {
-          "text": "Lisbon",
+          "text": "里斯本",
           "color": "green",
           "shape": "square",
           "isCorrect": false,
           "correctOrderIndex": 2
         },
         {
-          "text": "Braga",
+          "text": "布拉加",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "correctOrderIndex": 0
         },
         {
-          "text": "Faro",
+          "text": "法魯",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "correctOrderIndex": 3
         },
         {
-          "text": "Porto",
+          "text": "波多",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false,
@@ -368,7 +371,7 @@
     },
     {
       "type": "single_choice",
-      "prompt": "Which Portuguese navigator led the first voyage around the world (1519–1522)?",
+      "prompt": "哪位葡萄牙航海家率領船隊展開首次環球航行（1519 至 1522 年）？",
       "mediaPosition": "left",
       "config": {
         "timeLimitS": 20,
@@ -390,33 +393,33 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Magellan died on the way, in the Philippines; Juan Sebastián Elcano brought the last ship home."
+            "text": "麥哲倫途中在菲律賓身亡，最後由艾爾卡諾帶領僅存的一艘船返航。"
           }
         }
       ],
       "options": [
         {
-          "text": "Vasco da Gama",
+          "text": "達伽馬",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Bartolomeu Dias",
+          "text": "迪亞士",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Pedro Álvares Cabral",
+          "text": "卡布拉爾",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false,
           "struck": true
         },
         {
-          "text": "Ferdinand Magellan",
+          "text": "麥哲倫",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": true
@@ -425,7 +428,7 @@
     },
     {
       "type": "true_false",
-      "prompt": "Portugal is the world’s largest producer of cork.",
+      "prompt": "葡萄牙是全球最大的軟木生產國。",
       "config": {
         "timeLimitS": 10,
         "pointsMode": "standard",
@@ -435,19 +438,19 @@
         {
           "kind": "explanation",
           "data": {
-            "text": "Portugal produces about half of the world’s cork."
+            "text": "全球約有一半的軟木產自葡萄牙。"
           }
         }
       ],
       "options": [
         {
-          "text": "True",
+          "text": "正確",
           "color": "green",
           "shape": "square",
           "isCorrect": true
         },
         {
-          "text": "False",
+          "text": "錯誤",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
@@ -456,7 +459,7 @@
     },
     {
       "type": "poll",
-      "prompt": "Which Portuguese experience would you pick?",
+      "prompt": "到葡萄牙旅行，你最想體驗哪一項活動？",
       "config": {
         "timeLimitS": 15,
         "pointsMode": "standard",
@@ -464,25 +467,25 @@
       },
       "options": [
         {
-          "text": "Lisbon’s trams",
+          "text": "搭里斯本電車",
           "color": "green",
           "shape": "square",
           "isCorrect": false
         },
         {
-          "text": "Porto by the Douro",
+          "text": "漫步波多的杜羅河畔",
           "color": "red",
           "shape": "triangle",
           "isCorrect": false
         },
         {
-          "text": "The Algarve coast",
+          "text": "遊覽阿爾加維海岸",
           "color": "blue",
           "shape": "diamond",
           "isCorrect": false
         },
         {
-          "text": "The palaces of Sintra",
+          "text": "參觀辛特拉的宮殿",
           "color": "yellow",
           "shape": "circle",
           "isCorrect": false
@@ -493,8 +496,8 @@
       "type": "slide",
       "layout": "quote",
       "zones": {
-        "text": "To be great, be whole.",
-        "source": "Fernando Pessoa, as Ricardo Reis"
+        "text": "要成就偉大，就要做完整的自己。",
+        "source": "費爾南多・佩索亞，以里卡多・雷斯之名創作"
       },
       "background": {
         "gradient": {
@@ -512,47 +515,47 @@
   "media": {
     "media/lisbon.webp": {
       "name": "lisbon.webp",
-      "alt": "A yellow tram in a Lisbon street",
+      "alt": "里斯本街頭的黃色電車",
       "credit": "Николай Максимович · CC BY 3.0 · Wikimedia Commons"
     },
     "media/praca-comercio.webp": {
       "name": "praca-comercio.webp",
-      "alt": "Lisbon’s Praça do Comércio, with its statue and triumphal arch",
+      "alt": "里斯本商業廣場上的雕像與凱旋門",
       "credit": "Felix König · CC BY 3.0 · Wikimedia Commons"
     },
     "media/torre-del-oro.webp": {
       "name": "torre-del-oro.webp",
-      "alt": "A twelve-sided golden tower beside a river",
+      "alt": "河畔的十二邊形金色高塔",
       "credit": "Michal Osmenda from Brussels, Belgium · CC BY 2.0 · Wikimedia Commons"
     },
     "media/castel-santangelo.webp": {
       "name": "castel-santangelo.webp",
-      "alt": "A round fortress with a bridge lined with statues",
+      "alt": "圓形堡壘前有座兩側排列雕像的橋",
       "credit": "Jean-Pol GRANDMONT · CC BY 3.0 · Wikimedia Commons"
     },
     "media/white-tower.webp": {
       "name": "white-tower.webp",
-      "alt": "A square white keep with four corner turrets",
+      "alt": "四角設有小塔的白色方形主堡",
       "credit": "ktanaka · CC BY 3.0 · Wikimedia Commons"
     },
     "media/belem.webp": {
       "name": "belem.webp",
-      "alt": "An ornate stone tower with lookout turrets, at the water’s edge",
+      "alt": "水邊裝飾華麗、設有瞭望塔的石塔",
       "credit": "Neil · CC BY 2.0 · Wikimedia Commons"
     },
     "media/porto.webp": {
       "name": "porto.webp",
-      "alt": "The iron arch of the Dom Luís I bridge over the Douro in Porto",
+      "alt": "波多路易一世大橋橫跨杜羅河的鐵拱",
       "credit": "Małgorzata Kaczor · CC BY 3.0 · Wikimedia Commons"
     },
     "media/pastel-de-nata.webp": {
       "name": "pastel-de-nata.webp",
-      "alt": "A tray of custard tarts with scorched tops",
+      "alt": "一盤表面烤得焦香的葡式蛋塔",
       "credit": "fw42 from Germany · CC BY 2.0 · Wikimedia Commons"
     },
     "media/magellan.webp": {
       "name": "magellan.webp",
-      "alt": "A painted portrait of Ferdinand Magellan",
+      "alt": "麥哲倫的肖像畫",
       "credit": "Unknown author · Public domain · Wikimedia Commons"
     }
   }
